@@ -11939,3 +11939,5 @@ font-size: 88px!important;
 body[class*="page-product"] main.page-main { position: static; }
 .product-info-block .price-sec { font-size: 24px !important; }
 @media (max-width: 767px) { .about_us .custom_btn > div > a.btn.btn-purple, .custom_btn > div > a.btn.btn-purple { font-size: 15px !important; padding: 0 10px !important; gap: 8px; } }
+/* 2026-11-30 fix - single chevron in simple header dropdowns (About Us) */
+.megamenu .nav > li.simple-dropdown .sub-menu > ul.category-links > li > a::after { background-image: none !important; }
