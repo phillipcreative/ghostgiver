@@ -1,0 +1,145 @@
+{
+  "sections": {
+    "nav": {
+      "type": "landing-nav",
+      "settings": {}
+    },
+    "hero": {
+      "type": "landing-hero",
+      "settings": {
+        "kicker": "Anonymous Giving Made Fun",
+        "heading_lead": "Send a Gift Card by Text.",
+        "heading_accent": "Stay Anonymous.",
+        "text": "Choose a gift card, select an amount, and enter their mobile number. After checkout, create your anonymous message, and we'll text them a link to retrieve their surprise. They'll never have to know who sent it",
+        "gift_label": "Choose a Gift Card",
+        "gift_link": "shopify://collections/digital-gift-card-via-text",
+        "secondary_label": "Watch Video",
+        "secondary_link": "",
+        "photo_preset": "text",
+        "photo_position": "38% center",
+        "image_alt": "A woman reading an anonymous Ghost Giver gift card text",
+        "video_label": "Watch Video"
+      }
+    },
+    "benefits": {
+      "type": "landing-benefits",
+      "settings": {
+        "icon_1": "message",
+        "icon_2": "lock",
+        "icon_3": "mail",
+        "kicker": "Why Ghost Giver",
+        "heading": "What Makes Us Different",
+        "card_1_title": "Make It Personal",
+        "card_1_text": "Pair your digital gift card with a personal anonymous message they can read, hear, or watch",
+        "card_2_title": "Give Anonymously",
+        "card_2_text": "Ghost Giver sends the text on your behalf, so the recipient doesn't receive it from your phone number",
+        "card_3_title": "Hear Back From Them",
+        "card_3_text": "The recipient can send a personal thank-you. You may also receive confirmation when they retrieve their message, unless they opt out"
+      }
+    },
+    "how": {
+      "type": "landing-how-it-works",
+      "settings": {
+        "kicker": "The Process",
+        "heading": "How It Works",
+        "intro": "Three simple steps to send a digital gift card anonymously by text",
+        "step_1_title": "Choose a Gift Card",
+        "step_1_text": "Select a gift card from one of our many retailers and choose the amount you'd like to send.",
+        "step_2_title": "Enter Their Number",
+        "step_2_text": "Provide the recipient's name and mobile number, then complete checkout.",
+        "step_3_title": "We Send the Surprice",
+        "step_3_text": "After checkout, create your anonymous message. We'll text the recipient a link to their message and instructions to retrieve their gift card.",
+        "button_label": "Choose a Gift Card",
+        "button_link": "shopify://collections/digital-gift-card-via-text"
+      }
+    },
+    "experience": {
+      "type": "landing-experience",
+      "settings": {
+        "kicker": "The Experience",
+        "heading": "Imagine Their Surprise",
+        "text": "An unexpected text from Ghost Giver catches their attention. They follow the link, discover your personal anonymous message, and retrieve a digital gift card they never saw coming. Imagine their smile\u2014and their curiosity about who sent it",
+        "button_label": "Choose a Gift Card",
+        "button_link": "shopify://collections/digital-gift-card-via-text"
+      }
+    },
+    "faq": {
+      "type": "landing-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Will the recipient know who sent the gift?",
+            "answer": "Ghost Giver sends the text on your behalf without revealing your name or phone number. You can choose whether to include any hints about your identity in your personal message."
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "How does the recipient receive their digital gift card?",
+            "answer": ""
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Can I include a personal message with my gift card?",
+            "answer": ""
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Can the recipient send me a thank-you?",
+            "answer": ""
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "What information do I need to send a gift card?",
+            "answer": ""
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "How much does it cost to send a digital gift card?",
+            "answer": ""
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "settings": {
+        "kicker": "Common Questions",
+        "heading": "Frequently Asked"
+      }
+    },
+    "cta": {
+      "type": "landing-final-cta",
+      "settings": {
+        "kicker": "Ghost someone...the good way",
+        "heading": "Ready to Make Someone\u2019s Day?",
+        "text": "Choose a digital gift card, add a personal message, and we'll deliver your anonymous surprise by text. It's an easy way to make someone's day",
+        "button_label": "Choose a Gift Card",
+        "button_link": "shopify://collections/digital-gift-card-via-text"
+      }
+    }
+  },
+  "order": [
+    "nav",
+    "hero",
+    "benefits",
+    "how",
+    "experience",
+    "faq",
+    "cta"
+  ]
+}

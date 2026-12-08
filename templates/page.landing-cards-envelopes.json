@@ -1,0 +1,145 @@
+{
+  "sections": {
+    "nav": {
+      "type": "landing-nav",
+      "settings": {}
+    },
+    "hero": {
+      "type": "landing-hero",
+      "settings": {
+        "kicker": "Anonymous Giving Made Fun",
+        "heading_lead": "Give Anything.",
+        "heading_accent": "Stay Anonymous.",
+        "text": "Want to surprise someone anonymously\u2014your way? Leave a thoughtful gift on a neighbor's doorstep, brighten a coworker's day, or give anything you choose. With Ghost Giver Cards & Envelopes, you can include a personal anonymous message they can read, hear, or watch. You choose the gift, you create the surprise, and we help you keep your identity a mystery.",
+        "gift_label": "Shop Cards & Envelopes",
+        "gift_link": "shopify://collections/printed-cards-envelopes",
+        "secondary_label": "How It Works",
+        "secondary_link": "#gg-how",
+        "photo_preset": "cards",
+        "photo_position": "center",
+        "image_alt": "A woman opening a Ghost Giver card and envelope on her doorstep",
+        "video_label": "Watch Video"
+      }
+    },
+    "benefits": {
+      "type": "landing-benefits",
+      "settings": {
+        "icon_1": "message",
+        "icon_2": "lock",
+        "icon_3": "mail",
+        "kicker": "Why Ghost Giver",
+        "heading": "What Makes Us Different",
+        "card_1_title": "Give Your Way",
+        "card_1_text": "Give anything you want, whenever and however you choose. Simply include a Ghost Giver card and envelope with your surprise to create your own anonymous giving moment.",
+        "card_2_title": "Give Anonymously",
+        "card_2_text": "Create a personal message they can read, hear, or watch. Your recipient can retrieve it through Ghost Giver without knowing who sent the surprise\u2014unless you choose to reveal yourself.",
+        "card_3_title": "Hear Back From Them",
+        "card_3_text": "The recipient can send a personal thank-you through Ghost Giver. You may also receive confirmation when they retrieve your message, unless they opt out."
+      }
+    },
+    "how": {
+      "type": "landing-how-it-works",
+      "settings": {
+        "kicker": "The Process",
+        "heading": "How It Works",
+        "intro": "Three simple steps to Ghostgive anything you want\u2014your way.",
+        "step_1_title": "Choose your Cards",
+        "step_1_text": "Purchase a 12-pack of Ghost Giver cards and matching envelopes for $19.99. We'll ship them directly to you.",
+        "step_2_title": "Create Your Message",
+        "step_2_text": "Follow the instructions on the back of your card to activate your Ghost Code and create a personal anonymous message they can read, hear, or watch.",
+        "step_3_title": "Attach & Ghostgive",
+        "step_3_text": "Detach the recipient's portion of the card, place it in the envelope, and include it with whatever you're giving. They'll use the instructions to retrieve your anonymous message.",
+        "button_label": "Shop Cards & Envelopes",
+        "button_link": "shopify://collections/printed-cards-envelopes"
+      }
+    },
+    "experience": {
+      "type": "landing-experience",
+      "settings": {
+        "kicker": "The Experience",
+        "heading": "Imagine Their Surprise",
+        "text": "An unexpected gift is waiting for them perhaps on their doorstep, at their desk, or somewhere they least expect it. Along with the gift, they discover a Ghost Giver envelope. Inside, they find instructions for retrieving your personal anonymous message. They scan the QR code or visit the website, enter their access code, and discover that someone cared enough to surprise them without revealing who they are.",
+        "button_label": "Shop Cards & Envelopes",
+        "button_link": "shopify://collections/printed-cards-envelopes"
+      }
+    },
+    "faq": {
+      "type": "landing-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "What can I give with Ghost Giver Cards & Envelopes?",
+            "answer": "Almost anything! Leave a thoughtful gift on a neighbor's doorstep, surprise a coworker, give someone a gift card, or brighten someone's day with a small act of kindness. Simply include a Ghost Giver card and envelope with whatever you're giving. You choose the gift, how to give it, and who receives it."
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "How do I create my personal anonymous message?",
+            "answer": ""
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "How does the recipient retrieve my anonymous message?",
+            "answer": ""
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Will the recipient know who gave them the gift?",
+            "answer": ""
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Will I receive confirmation or a thank you from the recipient?",
+            "answer": ""
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "How much do Ghost Giver Cards & Envelopes cost?",
+            "answer": ""
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "settings": {
+        "kicker": "Common Questions",
+        "heading": "Frequently Asked"
+      }
+    },
+    "cta": {
+      "type": "landing-final-cta",
+      "settings": {
+        "kicker": "Ghost someone...the good way",
+        "heading": "Ready to Make Someone\u2019s Day?",
+        "text": "Choose what to give, create a personal anonymous message, and include a Ghost Giver card & envelope with your surprise. Whether it's a little kindness for a neighbor or a thoughtful giftfor a friend, you can Ghostgive on your own and leave them wondering who made their day.",
+        "button_label": "Shop Cards & Envelopes",
+        "button_link": "shopify://collections/printed-cards-envelopes"
+      }
+    }
+  },
+  "order": [
+    "nav",
+    "hero",
+    "benefits",
+    "how",
+    "experience",
+    "faq",
+    "cta"
+  ]
+}

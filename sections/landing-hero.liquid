@@ -61,6 +61,12 @@
           >
             {{ section.settings.video_label }}
           </button>
+        {% elsif section.settings.secondary_label != blank %}
+          {% if section.settings.secondary_link != blank %}
+            <a class="gg-btn gg-btn--ghost" href="{{ section.settings.secondary_link }}">{{ section.settings.secondary_label }}</a>
+          {% else %}
+            <button class="gg-btn gg-btn--ghost" type="button">{{ section.settings.secondary_label }}</button>
+          {% endif %}
         {% endif %}
       </div>
     </div>
@@ -68,12 +74,29 @@
       {% if section.settings.image != blank %}
         {{ section.settings.image | image_url: width: 1400 | image_tag: class: 'gg-hero__photo', alt: section.settings.image_alt }}
       {% else %}
+        {% case section.settings.photo_preset %}
+          {% when 'email' %}
+            {% assign hero_photo = 'landing-hero-email.png' %}
+          {% when 'text' %}
+            {% assign hero_photo = 'landing-hero-text.png' %}
+          {% when 'cards' %}
+            {% assign hero_photo = 'landing-hero-cards.jpg' %}
+          {% when 'retail' %}
+            {% assign hero_photo = 'landing-hero-retail.png' %}
+          {% when 'venmo' %}
+            {% assign hero_photo = 'landing-hero-venmo.jpg' %}
+          {% when 'food' %}
+            {% assign hero_photo = 'landing-hero-food.png' %}
+          {% else %}
+            {% assign hero_photo = 'landing-hero-photo.png' %}
+        {% endcase %}
         <img
           class="gg-hero__photo"
-          src="{{ 'landing-hero-photo.png' | asset_url }}"
+          src="{{ hero_photo | asset_url }}"
           alt="{{ section.settings.image_alt | escape }}"
           width="570"
           height="473"
+          style="object-position: {{ section.settings.photo_position | default: 'center' }}"
         >
       {% endif %}
     </div>
@@ -171,6 +194,38 @@
       "label": "Video URL",
       "accept": ["youtube", "vimeo"],
       "info": "YouTube or Vimeo link. The video button is hidden until a video or video URL is set."
+    },
+    {
+      "type": "select",
+      "id": "photo_preset",
+      "label": "Photo",
+      "options": [
+        { "value": "default", "label": "Default" },
+        { "value": "email", "label": "Gift card by email" },
+        { "value": "text", "label": "Gift card by text" },
+        { "value": "cards", "label": "Cards and envelopes" },
+        { "value": "retail", "label": "Online retailers" },
+        { "value": "venmo", "label": "Venmo" },
+        { "value": "food", "label": "Food delivery" }
+      ],
+      "default": "default"
+    },
+    {
+      "type": "text",
+      "id": "photo_position",
+      "label": "Photo position",
+      "default": "center"
+    },
+    {
+      "type": "text",
+      "id": "secondary_label",
+      "label": "Secondary button label"
+    },
+    {
+      "type": "text",
+      "id": "secondary_link",
+      "label": "Secondary button link",
+      "info": "Used when no video is set. Leave blank for a button with no link, or use #gg-how for How It Works."
     },
     {
       "type": "image_picker",

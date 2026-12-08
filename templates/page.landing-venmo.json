@@ -1,0 +1,145 @@
+{
+  "sections": {
+    "nav": {
+      "type": "landing-nav",
+      "settings": {}
+    },
+    "hero": {
+      "type": "landing-hero",
+      "settings": {
+        "kicker": "Anonymous Giving Made Fun",
+        "heading_lead": "Send Cash Through Venmo.",
+        "heading_accent": "Stay Anonymous.",
+        "text": "Choose an amount, enter their Venmo username, and add a personal anonymous message. After checkout, Ghost Giver sends the cash and your message from our own Venmo account\u2014not yours. They'll receive an unexpected surprise without knowing who sent it.",
+        "gift_label": "Choose an Amount",
+        "gift_link": "shopify://collections/send-cash-via-venmo",
+        "secondary_label": "How It Works",
+        "secondary_link": "#gg-how",
+        "photo_preset": "venmo",
+        "photo_position": "center",
+        "image_alt": "A woman receiving an anonymous Venmo gift from Ghost Giver",
+        "video_label": "Watch Video"
+      }
+    },
+    "benefits": {
+      "type": "landing-benefits",
+      "settings": {
+        "icon_1": "message",
+        "icon_2": "lock",
+        "icon_3": "mail",
+        "kicker": "Why Ghost Giver",
+        "heading": "What Makes Us Different",
+        "card_1_title": "Make It Personal",
+        "card_1_text": "Add a personal anonymous message to your cash gift. We'll include it with the Venmo payment to make your surprise more meaningful.",
+        "card_2_title": "Give Anonymously",
+        "card_2_text": "We send the money from Ghost Giver's own Venmo account, not yours, so the recipient doesn't see your personal Venmo account as the sender.",
+        "card_3_title": "Cash They Can Use",
+        "card_3_text": "Send anywhere from $5 to $100. No gift card to choose or package to ship\u2014just a thoughtful cash surprise they can use however they like."
+      }
+    },
+    "how": {
+      "type": "landing-how-it-works",
+      "settings": {
+        "kicker": "The Process",
+        "heading": "How It Works",
+        "intro": "Three simple steps to surprise someone with cash through Venmo\u2014anonymously.",
+        "step_1_title": "Choose an Amount",
+        "step_1_text": "Select how much cash you'd like to send, from $5 to $100.",
+        "step_2_title": "Add Their VENMO & Message",
+        "step_2_text": "Enter the recipient's Venmo @username and write a personal anonymous message.",
+        "step_3_title": "We Send it Anonymously",
+        "step_3_text": "Complete checkout, and we'll send the cash and message from Ghost Giver's Venmo account\u2014not yours. Please allow up to 24 hours for processing.",
+        "button_label": "Choose an Amount",
+        "button_link": "shopify://collections/send-cash-via-venmo"
+      }
+    },
+    "experience": {
+      "type": "landing-experience",
+      "settings": {
+        "kicker": "The Experience",
+        "heading": "Imagine Their Surprise",
+        "text": "An unexpected Venmo payment arrives from Ghost Giver. They discover a cash surprise and a personal message from someone who chose to remain anonymous. Imagine their smile\u2014and their curiosity about who just made their day.",
+        "button_label": "Choose an Amount",
+        "button_link": "shopify://collections/send-cash-via-venmo"
+      }
+    },
+    "faq": {
+      "type": "landing-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Will the recipient know who sent the money?",
+            "answer": "No. Ghost Giver sends the cash from our own Venmo account, not yours. The recipient will see Ghost Giver as the sender, without knowing who purchased the cash gift, unless you choose to reveal your identity in your personal message."
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "What information do I need to send cash through Venmo?",
+            "answer": ""
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Can I include a personal anonymous message?",
+            "answer": ""
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "How long does it take for the recipient to receive the cash?",
+            "answer": ""
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Will I receive delivery confirmation or a thank you from the recipient?",
+            "answer": ""
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "How much does it cost to send cash through Venmo?",
+            "answer": ""
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "settings": {
+        "kicker": "Common Questions",
+        "heading": "Frequently Asked"
+      }
+    },
+    "cta": {
+      "type": "landing-final-cta",
+      "settings": {
+        "kicker": "Ghost someone...the good way",
+        "heading": "Ready to Make Someone\u2019s Day?",
+        "text": "Choose an amount, add a personal message, and we'll send the cash through Venmo from our account\u2014not yours. It's a fun and easy way to surprise someone anonymously.",
+        "button_label": "Choose an Amount",
+        "button_link": "shopify://collections/send-cash-via-venmo"
+      }
+    }
+  },
+  "order": [
+    "nav",
+    "hero",
+    "benefits",
+    "how",
+    "experience",
+    "faq",
+    "cta"
+  ]
+}

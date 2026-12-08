@@ -1,0 +1,30 @@
+{%- liquid
+  assign icon_name = icon | default: fallback
+  case icon_name
+    when 'message'
+      assign icon_file = 'landing-icon-message.svg'
+      assign icon_width = 32
+      assign icon_height = 33
+    when 'lock'
+      assign icon_file = 'landing-icon-lock.svg'
+      assign icon_width = 39
+      assign icon_height = 33
+    when 'mail'
+      assign icon_file = 'landing-icon-mail.svg'
+      assign icon_width = 32
+      assign icon_height = 32
+    when 'anonymous'
+      assign icon_file = 'landing-icon-anonymous.svg'
+      assign icon_width = 39
+      assign icon_height = 33
+    when 'thanks'
+      assign icon_file = 'landing-icon-thanks.svg'
+      assign icon_width = 32
+      assign icon_height = 32
+    else
+      assign icon_file = 'landing-icon-personal.svg'
+      assign icon_width = 32
+      assign icon_height = 33
+  endcase
+-%}
+<img src="{{ icon_file | asset_url }}" alt="" width="{{ icon_width }}" height="{{ icon_height }}">

@@ -6,21 +6,21 @@
   <div class="gg-benefits__grid">
     <article class="gg-benefit">
       <div class="gg-benefit__icon">
-        <img src="{{ 'landing-icon-personal.svg' | asset_url }}" alt="" width="32" height="33">
+        {% render 'landing-benefit-icon', icon: section.settings.icon_1, fallback: 'personal' %}
       </div>
       <h3>{{ section.settings.card_1_title }}</h3>
       <p>{{ section.settings.card_1_text }}</p>
     </article>
     <article class="gg-benefit">
       <div class="gg-benefit__icon">
-        <img src="{{ 'landing-icon-anonymous.svg' | asset_url }}" alt="" width="39" height="33">
+        {% render 'landing-benefit-icon', icon: section.settings.icon_2, fallback: 'anonymous' %}
       </div>
       <h3>{{ section.settings.card_2_title }}</h3>
       <p>{{ section.settings.card_2_text }}</p>
     </article>
     <article class="gg-benefit">
       <div class="gg-benefit__icon">
-        <img src="{{ 'landing-icon-thanks.svg' | asset_url }}" alt="" width="32" height="32">
+        {% render 'landing-benefit-icon', icon: section.settings.icon_3, fallback: 'thanks' %}
       </div>
       <h3>{{ section.settings.card_3_title }}</h3>
       <p>{{ section.settings.card_3_text }}</p>
@@ -32,6 +32,42 @@
 {
   "name": "Landing benefits",
   "settings": [
+    {
+      "type": "select",
+      "id": "icon_1",
+      "label": "Card 1 icon",
+      "options": [
+        { "value": "personal", "label": "Personal" },
+        { "value": "message", "label": "Message" },
+        { "value": "lock", "label": "Lock" },
+        { "value": "mail", "label": "Mail" }
+      ],
+      "default": "personal"
+    },
+    {
+      "type": "select",
+      "id": "icon_2",
+      "label": "Card 2 icon",
+      "options": [
+        { "value": "anonymous", "label": "Anonymous" },
+        { "value": "message", "label": "Message" },
+        { "value": "lock", "label": "Lock" },
+        { "value": "mail", "label": "Mail" }
+      ],
+      "default": "anonymous"
+    },
+    {
+      "type": "select",
+      "id": "icon_3",
+      "label": "Card 3 icon",
+      "options": [
+        { "value": "thanks", "label": "Thanks" },
+        { "value": "message", "label": "Message" },
+        { "value": "lock", "label": "Lock" },
+        { "value": "mail", "label": "Mail" }
+      ],
+      "default": "thanks"
+    },
     {
       "type": "text",
       "id": "kicker",

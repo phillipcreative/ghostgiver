@@ -1,3 +1,8 @@
+{{ 'landing-page.css' | asset_url | stylesheet_tag }}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <nav class="gg-landing gg-nav" aria-label="{{ shop.name | escape }}">
   <a class="gg-nav__logo" href="{{ routes.root_url }}">
     <img src="{{ 'landing-logo.svg' | asset_url }}" alt="{{ shop.name | escape }}" width="269" height="55">
@@ -12,6 +17,8 @@
     <img src="{{ 'landing-icon-menu.svg' | asset_url }}" alt="" width="24" height="18">
   </a>
 </nav>
+
+<script src="{{ 'landing-page.js' | asset_url }}" defer></script>
 
 {% schema %}
 {

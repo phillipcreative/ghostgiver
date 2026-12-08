@@ -1,0 +1,145 @@
+{
+  "sections": {
+    "nav": {
+      "type": "landing-nav",
+      "settings": {}
+    },
+    "hero": {
+      "type": "landing-hero",
+      "settings": {
+        "kicker": "Anonymous Giving Made Fun",
+        "heading_lead": "Send Food.",
+        "heading_accent": "Keep Your Message Anonymous.",
+        "text": "Surprising someone with food from DoorDash or another delivery service? Add a little mystery with Ghost Giver! Purchase a Ghost Code, then include our special code and instructions in the delivery service's gift message or delivery notes. When their food arrives, your recipient can retrieve your personal anonymous message and discover they've been ghosted...the good way!",
+        "gift_label": "Get a Ghost Code",
+        "gift_link": "shopify://collections/food-delivery",
+        "secondary_label": "How It Works",
+        "secondary_link": "#gg-how",
+        "photo_preset": "food",
+        "photo_position": "center 40%",
+        "image_alt": "A woman receiving a food delivery with an anonymous Ghost Giver message",
+        "video_label": "Watch Video"
+      }
+    },
+    "benefits": {
+      "type": "landing-benefits",
+      "settings": {
+        "icon_1": "message",
+        "icon_2": "lock",
+        "icon_3": "mail",
+        "kicker": "Why Ghost Giver",
+        "heading": "What Makes Us Different",
+        "card_1_title": "Make It Personal",
+        "card_1_text": "Add a personal anonymous message they can read, hear, or watch. It's a thoughtful way to make an unexpected food delivery even more special.",
+        "card_2_title": "Keep Your Message Anonymous",
+        "card_2_text": "Our Ghost Code lets recipients retrieve your personal message without Ghost Giver revealing your identity. You decide whether to leave any hints about who sent it.",
+        "card_3_title": "Hear Back From Them",
+        "card_3_text": "The recipient can send a personal thank-you through Ghost Giver. You may also receive confirmation when they retrieve your message, unless they opt out."
+      }
+    },
+    "how": {
+      "type": "landing-how-it-works",
+      "settings": {
+        "kicker": "The Process",
+        "heading": "How It Works",
+        "intro": "Three simple steps to add an anonymous message to a food delivery.",
+        "step_1_title": "Get a Ghost Code",
+        "step_1_text": "Purchase your Ghost Code for $4.99. After checkout, we'll provide your code and instructions for creating your anonymous message.",
+        "step_2_title": "Order Their Food",
+        "step_2_text": "Choose their favorite food from a delivery service that allows you to include a gift message or delivery instructions for the recipient.",
+        "step_3_title": "Add your Ghost Code",
+        "step_3_text": "Paste the Ghost Code and instructions into the service's gift-message field or recipient-visible delivery notes. When their food arrives, they can use the code to retrieve your anonymous message.",
+        "button_label": "Get a Ghost Code",
+        "button_link": "shopify://collections/food-delivery"
+      }
+    },
+    "experience": {
+      "type": "landing-experience",
+      "settings": {
+        "kicker": "The Experience",
+        "heading": "Imagine Their Surprise",
+        "text": "An unexpected food delivery arrives at their door. Along with their meal, they discover instructions for retrieving a personal anonymous message. They visit the website provided, enter their Ghost Code, and uncover a thoughtful surprise that makes the food delivery even more memorable.",
+        "button_label": "Get a Ghost Code",
+        "button_link": "shopify://collections/food-delivery"
+      }
+    },
+    "faq": {
+      "type": "landing-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Can I remain anonymous when sending food through a delivery service?",
+            "answer": "Ghost Giver allows you to include a personal anonymous message without revealing your identity through our service. However, the food delivery provider controls its own order details, delivery notifications, and receipts. Be sure to review the provider's options to ensure your name, email, or phone number isn't shared with the recipient."
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "What is a Ghost Code, and how does it work?",
+            "answer": ""
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Which food delivery services can I use?",
+            "answer": ""
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Can I include a text, audio, or video message?",
+            "answer": ""
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Will I receive confirmation or a thank you from the recipient?",
+            "answer": ""
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "How much does a Ghost Code cost?",
+            "answer": ""
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "settings": {
+        "kicker": "Common Questions",
+        "heading": "Frequently Asked"
+      }
+    },
+    "cta": {
+      "type": "landing-final-cta",
+      "settings": {
+        "kicker": "Ghost someone...the good way",
+        "heading": "Ready to Make Someone\u2019s Day?",
+        "text": "Make an unexpected food delivery even more personal. Get a Ghost Code, include it with the delivery service's gift message or recipient-visible instructions, and let them discover your anonymous message when their food arrives.",
+        "button_label": "Get a Ghost Code",
+        "button_link": "shopify://collections/food-delivery"
+      }
+    }
+  },
+  "order": [
+    "nav",
+    "hero",
+    "benefits",
+    "how",
+    "experience",
+    "faq",
+    "cta"
+  ]
+}
