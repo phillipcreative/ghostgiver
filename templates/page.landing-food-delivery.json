@@ -60,7 +60,8 @@
         "heading": "Imagine Their Surprise",
         "text": "An unexpected food delivery arrives at their door. Along with their meal, they discover instructions for retrieving a personal anonymous message. They visit the website provided, enter their Ghost Code, and uncover a thoughtful surprise that makes the food delivery even more memorable.",
         "button_label": "Get a Ghost Code",
-        "button_link": "shopify://collections/food-delivery"
+        "button_link": "shopify://collections/food-delivery",
+        "photo_preset": "food"
       }
     },
     "faq": {
@@ -126,7 +127,7 @@
       "type": "landing-final-cta",
       "settings": {
         "kicker": "Ghost someone...the good way",
-        "heading": "Ready to Make Someone\u2019s Day?",
+        "heading": "Ready to Make Someone’s Day?",
         "text": "Make an unexpected food delivery even more personal. Get a Ghost Code, include it with the delivery service's gift message or recipient-visible instructions, and let them discover your anonymous message when their food arrives.",
         "button_label": "Get a Ghost Code",
         "button_link": "shopify://collections/food-delivery"

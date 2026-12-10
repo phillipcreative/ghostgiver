@@ -227,9 +227,9 @@ body.landing-page .gg-hero__text {
   max-width: 501px;
   margin-top: 4.85px;
   color: #fff !important;
-  font-size: 16.49px !important;
+  font-size: 14px !important;
   font-weight: 400 !important;
-  line-height: 27.484px !important;
+  line-height: 22px !important;
 }
 
 .gg-hero__actions {
@@ -353,7 +353,7 @@ body.landing-page .gg-steps__title {
   padding: 38px 14px 0 34px;
   border: 1px solid #a7d1ef;
   border-radius: 16px;
-  background: #daebf9;
+  background: transparent;
   text-align: left;
   cursor: pointer;
   transition: background-color var(--gg-benefit-transition), border-color var(--gg-benefit-transition);
@@ -519,8 +519,46 @@ body.landing-page .gg-steps__action .gg-btn {
   height: 520px;
   padding: 117px 20px 0 100px;
   background:
-    linear-gradient(90deg, #0f2d4b 21.991%, rgba(30, 61, 91, 0) 100%),
-    var(--gg-experience-image) right 34.85% / max(105%, 1312px) auto no-repeat #1e3d5b;
+    linear-gradient(90deg, #0f2d4b var(--gg-experience-fade-start, 21.991%), rgba(30, 61, 91, 0) 100%),
+    var(--gg-experience-image) var(--gg-experience-position, right 34.85%) / var(--gg-experience-size, max(105%, 1312px) auto) no-repeat #1e3d5b;
+}
+
+body.landing-email {
+  --gg-experience-fade-start: calc(100% - 1123.3px);
+  --gg-experience-position: right -246.8px top -45.6px;
+  --gg-experience-size: 1603px 635.2px;
+}
+
+body.landing-text {
+  --gg-experience-fade-start: calc(100% - 1220.8px);
+  --gg-experience-position: right -41.9px top 0;
+  --gg-experience-size: 1203.8px 803.7px;
+}
+
+body.landing-cards-envelopes {
+  --gg-experience-fade-start: calc(100% - 997.8px);
+  --gg-experience-position: right 0 top -32.4px;
+  --gg-experience-size: 1024.2px 592px;
+}
+
+body.landing-online-retailer {
+  --gg-experience-text-width: 630px;
+  --gg-experience-fade-start: calc(100% - 1040.2px);
+  --gg-experience-position: right -10px top -35px;
+  --gg-experience-size: 1024px 616.5px;
+}
+
+body.landing-venmo {
+  --gg-experience-fade-start: calc(100% - 868.8px);
+  --gg-experience-position: right -23px top -14px;
+  --gg-experience-size: 880px 543.1px;
+}
+
+body.landing-food-delivery {
+  --gg-experience-text-width: 641px;
+  --gg-experience-fade-start: calc(100% - 1009.3px);
+  --gg-experience-position: right 0 top -6.8px;
+  --gg-experience-size: 1041px 641.7px;
 }
 
 body.landing-page .gg-experience__kicker {
@@ -540,7 +578,7 @@ body.landing-page .gg-experience__title {
 }
 
 body.landing-page .gg-experience__text {
-  max-width: 621px;
+  max-width: var(--gg-experience-text-width, 621px);
   margin-top: 23.6px;
   color: #fff !important;
   font-size: 18px !important;
@@ -668,7 +706,7 @@ body.landing-page .gg-faq__answer p {
 .gg-cta {
   isolation: isolate;
   overflow: hidden;
-  padding: 114px 20px 102px;
+  padding: 114px 20px var(--gg-cta-padding-bottom, 102px);
   background: #af59d7;
   text-align: center;
 }
@@ -703,7 +741,7 @@ body.landing-page .gg-cta__title {
 }
 
 body.landing-page .gg-cta__text {
-  max-width: 620px;
+  max-width: var(--gg-cta-text-width, 620px);
   margin: 12.7px auto 0;
   color: #fff !important;
   font-size: 19px !important;
@@ -713,7 +751,44 @@ body.landing-page .gg-cta__text {
 }
 
 .gg-cta__action {
-  margin-top: 30px;
+  margin-top: var(--gg-cta-action-gap, 30px);
+}
+
+body.landing-email,
+body.landing-online-retailer,
+body.landing-venmo,
+body.landing-food-delivery {
+  --gg-cta-action-gap: 13px;
+  --gg-cta-padding-bottom: 89px;
+}
+
+body.landing-text {
+  --gg-cta-action-gap: 24px;
+  --gg-cta-padding-bottom: 78px;
+}
+
+body.landing-cards-envelopes {
+  --gg-cta-text-width: 896px;
+  --gg-cta-action-gap: 39px;
+  --gg-cta-padding-bottom: 99px;
+}
+
+body.landing-online-retailer {
+  --gg-cta-text-width: 625px;
+}
+
+body.landing-food-delivery {
+  --gg-cta-text-width: 771px;
+}
+
+@media (min-width: 990px) {
+  body.landing-cards-envelopes .gg-cta {
+    padding-top: 89px;
+  }
+
+  body.landing-cards-envelopes .gg-cta__text {
+    margin-top: 23.7px;
+  }
 }
 
 @media (max-width: 989px) {
@@ -904,7 +979,37 @@ body.landing-page .gg-cta__text {
     padding: 381px 20px 0;
     background:
       linear-gradient(180deg, rgba(30, 61, 91, 0) 12.891%, #0f2d4b 62.044%),
-      var(--gg-experience-image) 85.2% 0 / 278.46% auto no-repeat #0f2d4b;
+      var(--gg-experience-image-mobile, var(--gg-experience-image)) var(--gg-experience-mobile-position, 85.2% 0) / var(--gg-experience-mobile-size, 278.46% auto) no-repeat #0f2d4b;
+  }
+
+  body.landing-email {
+    --gg-experience-mobile-position: 57.7% 0;
+    --gg-experience-mobile-size: 238.65% 99.94%;
+  }
+
+  body.landing-text {
+    --gg-experience-mobile-position: 45% 0;
+    --gg-experience-mobile-size: 236.16% 100.05%;
+  }
+
+  body.landing-cards-envelopes {
+    --gg-experience-mobile-position: 44.4% 0;
+    --gg-experience-mobile-size: 157.19% 57.27%;
+  }
+
+  body.landing-online-retailer {
+    --gg-experience-mobile-position: 51.9% -8.2%;
+    --gg-experience-mobile-size: 190.78% 70.28%;
+  }
+
+  body.landing-venmo {
+    --gg-experience-mobile-position: 28.3% 0;
+    --gg-experience-mobile-size: 145.94% 60.84%;
+  }
+
+  body.landing-food-delivery {
+    --gg-experience-mobile-position: 94% 0;
+    --gg-experience-mobile-size: 158.57% 62%;
   }
 
   body.landing-page .gg-experience__kicker {
@@ -985,6 +1090,26 @@ body.landing-page .gg-cta__text {
     margin-left: 0;
   }
 
+  body.landing-cards-envelopes {
+    --gg-cta-text-width-mobile: 388px;
+  }
+
+  body.landing-venmo {
+    --gg-cta-text-width-mobile: 390px;
+  }
+
+  body.landing-food-delivery {
+    --gg-cta-text-width-mobile: 389px;
+  }
+
+  body.landing-cards-envelopes .gg-cta {
+    padding-bottom: 168px;
+  }
+
+  body.landing-cards-envelopes .gg-cta__silhouettes {
+    top: 352px;
+  }
+
   body.landing-page .gg-cta__kicker {
     margin-bottom: 15.15px;
     font-size: 13px !important;
@@ -999,10 +1124,14 @@ body.landing-page .gg-cta__text {
   }
 
   body.landing-page .gg-cta__text {
-    max-width: 366px;
+    max-width: var(--gg-cta-text-width-mobile, 366px);
     margin-top: 15px;
     font-size: 13px !important;
     line-height: 25px !important;
+  }
+
+  body.landing-food-delivery .gg-cta__text {
+    line-height: 18px !important;
   }
 
   .gg-cta__action {

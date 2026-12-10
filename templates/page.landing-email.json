@@ -60,7 +60,8 @@
         "heading": "Imagine Their Surprise",
         "text": "An unexpected email from Ghost Giver catches their attention. They follow the link, discover your personal anonymous message, and retrieve a digital gift card they never saw coming. Imagine their smile and their curiosity about who sent it.",
         "button_label": "Choose a Gift Card",
-        "button_link": "shopify://collections/digital-gift-card-via-email"
+        "button_link": "shopify://collections/digital-gift-card-via-email",
+        "photo_preset": "email"
       }
     },
     "faq": {
@@ -69,7 +70,7 @@
         "q1": {
           "type": "question",
           "settings": {
-            "question": "Will the recipient know who sent the gift Card?",
+            "question": "Will the recipient know who sent the gift card?",
             "answer": "Ghost Giver sends the email on your behalf without revealing your name or email address. You can choose whether to include any hints about your identity in your personal message."
           }
         },
@@ -126,7 +127,7 @@
       "type": "landing-final-cta",
       "settings": {
         "kicker": "Ghost someone...the good way",
-        "heading": "Ready to Make Someone\u2019s Day?",
+        "heading": "Ready to Make Someone’s Day?",
         "text": "Choose a digital gift card, add a personal message, and we'll deliver your anonymous surprise by email. It's an easy way to make someone's day.",
         "button_label": "Choose a Gift Card",
         "button_link": "shopify://collections/digital-gift-card-via-email"

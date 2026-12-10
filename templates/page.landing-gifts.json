@@ -1,0 +1,127 @@
+{
+  "sections": {
+    "nav": {
+      "type": "landing-nav",
+      "settings": {}
+    },
+    "hero": {
+      "type": "landing-hero",
+      "settings": {
+        "kicker": "Anonymous Giving Made Fun",
+        "heading_lead": "Send a Gift Anonymously.",
+        "heading_accent": "Keep Them Guessing.",
+        "text": "Choose a thoughtful gift, add a personal message, and we'll ship it anonymously to the recipient. They'll love the surprise and wonder who sent it.",
+        "gift_label": "Choose a Gift",
+        "gift_link": "shopify://collections/gifts",
+        "video_label": "Watch Video",
+        "video": "shopify://files/videos/Ghost Giver_Explainer_web.mp4",
+        "photo_preset": "default",
+        "photo_position": "center",
+        "image_alt": "A woman opening an anonymous Ghost Giver gift"
+      }
+    },
+    "benefits": {
+      "type": "landing-benefits",
+      "settings": {
+        "kicker": "Why Ghost Giver",
+        "heading": "What Makes Us Different",
+        "card_1_title": "Make It Personal",
+        "card_1_text": "Add a personal message that turns a thoughtful gift into an unforgettable surprise.",
+        "card_2_title": "Give Anonymously",
+        "card_2_text": "We ship your gift directly to the recipient without revealing your identity.",
+        "card_3_title": "Hear Back From Them",
+        "card_3_text": "The recipient can send a thank-you back through Ghost Giver, while your identity remains a mystery."
+      }
+    },
+    "how": {
+      "type": "landing-how-it-works",
+      "settings": {
+        "kicker": "The Process",
+        "heading": "How It Works",
+        "intro": "Three simple steps to send someone a gift anonymously.",
+        "step_1_title": "Choose a Gift",
+        "step_1_text": "Browse our selection of gifts and choose the perfect surprise.",
+        "step_2_title": "Add Your Message",
+        "step_2_text": "Make it personal with an anonymous text, audio, or video message.",
+        "step_3_title": "We Ship It",
+        "step_3_text": "We ship your gift directly to the recipient without revealing who sent it.",
+        "button_label": "Choose a Gift",
+        "button_link": "shopify://collections/gifts"
+      }
+    },
+    "experience": {
+      "type": "landing-experience",
+      "settings": {
+        "kicker": "The Experience",
+        "heading": "Imagine Their Surprise",
+        "text": "An unexpected gift arrives in the mail. They open it to discover a thoughtful surprise from someone who chose to remain anonymous. Just imagine the smile on their face and the curiosity about who sent it.",
+        "button_label": "Choose a Gift",
+        "button_link": "shopify://collections/gifts",
+        "photo_preset": "default"
+      }
+    },
+    "faq": {
+      "type": "landing-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Will the recipient know who sent the gift?",
+            "answer": "Ghost Giver is designed to keep your identity private from the recipient. We send the gift on your behalf, and you decide whether to include any hints about who you are in your personal message."
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "How does the recipient read my anonymous message?",
+            "answer": "When you ghostgive through Ghost Giver, your recipient visits message.ghostgiver.com and enters the code on their card. That is where they read, listen to, or watch your anonymous message."
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Can the recipient send me a thank you?",
+            "answer": "Yes. After they open their message, we ask if they would like to send a thank-you. If they do, you will get a text and email, and your identity stays hidden."
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Do I need the recipient's mailing address?",
+            "answer": "Yes. We ship the gift, so we need the recipient’s mailing address. Your name is not on the package."
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "How long does shipping take?",
+            "answer": "Shipping time depends on the gift and the destination. You will see the shipping options for your gift before you check out."
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "How much does it cost to send a gift?",
+            "answer": "You pay for the gift you choose, plus any shipping or message options shown at checkout."
+          }
+        }
+      },
+      "block_order": ["q1", "q2", "q3", "q4", "q5", "q6"],
+      "settings": {
+        "kicker": "Common Questions",
+        "heading": "Frequently Asked"
+      }
+    },
+    "cta": {
+      "type": "landing-final-cta",
+      "settings": {
+        "kicker": "Ghost someone...the good way",
+        "heading": "Ready to Make Someone’s Day?",
+        "text": "Choose a gift, add a personal message, and we'll ship it anonymously without revealing who sent it.",
+        "button_label": "Choose a Gift",
+        "button_link": "shopify://collections/gifts"
+      }
+    }
+  },
+  "order": ["nav", "hero", "benefits", "how", "experience", "faq", "cta"]
+}

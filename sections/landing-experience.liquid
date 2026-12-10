@@ -1,13 +1,33 @@
 {% if section.settings.image != blank %}
   {% assign experience_image = section.settings.image | image_url: width: 2000 %}
 {% else %}
-  {% assign experience_image = 'landing-experience-photo.jpg' | asset_url %}
+  {% case section.settings.photo_preset %}
+    {% when 'email' %}
+      {% assign experience_photo = 'landing-experience-email.jpg' %}
+      {% assign experience_photo_mobile = 'landing-experience-email-mobile.jpg' %}
+    {% when 'text' %}
+      {% assign experience_photo = 'landing-experience-text.jpg' %}
+    {% when 'cards' %}
+      {% assign experience_photo = 'landing-experience-cards.jpg' %}
+    {% when 'retail' %}
+      {% assign experience_photo = 'landing-experience-retail.jpg' %}
+    {% when 'venmo' %}
+      {% assign experience_photo = 'landing-experience-venmo.jpg' %}
+    {% when 'food' %}
+      {% assign experience_photo = 'landing-experience-food.jpg' %}
+    {% else %}
+      {% assign experience_photo = 'landing-experience-photo.jpg' %}
+  {% endcase %}
+  {% assign experience_image = experience_photo | asset_url %}
+  {% if experience_photo_mobile != blank %}
+    {% assign experience_image_mobile = experience_photo_mobile | asset_url %}
+  {% endif %}
 {% endif %}
 
 <section
   id="gg-experience"
   class="gg-landing gg-experience"
-  style="--gg-experience-image: url('{{ experience_image }}');"
+  style="--gg-experience-image: url('{{ experience_image }}');{% if experience_image_mobile != blank %}--gg-experience-image-mobile: url('{{ experience_image_mobile }}');{% endif %}"
 >
   <div class="gg-experience__inner">
     <p class="gg-kicker gg-experience__kicker">{{ section.settings.kicker }}</p>
@@ -54,6 +74,21 @@
       "type": "url",
       "id": "button_link",
       "label": "Button link"
+    },
+    {
+      "type": "select",
+      "id": "photo_preset",
+      "label": "Background photo",
+      "options": [
+        { "value": "default", "label": "Default" },
+        { "value": "email", "label": "Gift card by email" },
+        { "value": "text", "label": "Gift card by text" },
+        { "value": "cards", "label": "Cards and envelopes" },
+        { "value": "retail", "label": "Online retailers" },
+        { "value": "venmo", "label": "Venmo" },
+        { "value": "food", "label": "Food delivery" }
+      ],
+      "default": "default"
     },
     {
       "type": "image_picker",

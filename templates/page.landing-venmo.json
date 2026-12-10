@@ -10,9 +10,9 @@
         "kicker": "Anonymous Giving Made Fun",
         "heading_lead": "Send Cash Through Venmo.",
         "heading_accent": "Stay Anonymous.",
-        "text": "Choose an amount, enter their Venmo username, and add a personal anonymous message. After checkout, Ghost Giver sends the cash and your message from our own Venmo account\u2014not yours. They'll receive an unexpected surprise without knowing who sent it.",
+        "text": "Choose an amount, enter their Venmo username, and add a personal anonymous message. After checkout, Ghost Giver sends the cash and your message from our own Venmo account—not yours. They'll receive an unexpected surprise without knowing who sent it.",
         "gift_label": "Choose an Amount",
-        "gift_link": "shopify://collections/send-cash-via-venmo",
+        "gift_link": "shopify://collections/send-cash",
         "secondary_label": "How It Works",
         "secondary_link": "#gg-how",
         "photo_preset": "venmo",
@@ -34,7 +34,7 @@
         "card_2_title": "Give Anonymously",
         "card_2_text": "We send the money from Ghost Giver's own Venmo account, not yours, so the recipient doesn't see your personal Venmo account as the sender.",
         "card_3_title": "Cash They Can Use",
-        "card_3_text": "Send anywhere from $5 to $100. No gift card to choose or package to ship\u2014just a thoughtful cash surprise they can use however they like."
+        "card_3_text": "Send anywhere from $5 to $100. No gift card to choose or package to ship—just a thoughtful cash surprise they can use however they like."
       }
     },
     "how": {
@@ -42,15 +42,15 @@
       "settings": {
         "kicker": "The Process",
         "heading": "How It Works",
-        "intro": "Three simple steps to surprise someone with cash through Venmo\u2014anonymously.",
+        "intro": "Three simple steps to surprise someone with cash through Venmo—anonymously.",
         "step_1_title": "Choose an Amount",
         "step_1_text": "Select how much cash you'd like to send, from $5 to $100.",
         "step_2_title": "Add Their VENMO & Message",
         "step_2_text": "Enter the recipient's Venmo @username and write a personal anonymous message.",
         "step_3_title": "We Send it Anonymously",
-        "step_3_text": "Complete checkout, and we'll send the cash and message from Ghost Giver's Venmo account\u2014not yours. Please allow up to 24 hours for processing.",
+        "step_3_text": "Complete checkout, and we'll send the cash and message from Ghost Giver's Venmo account—not yours. Please allow up to 24 hours for processing.",
         "button_label": "Choose an Amount",
-        "button_link": "shopify://collections/send-cash-via-venmo"
+        "button_link": "shopify://collections/send-cash"
       }
     },
     "experience": {
@@ -58,9 +58,10 @@
       "settings": {
         "kicker": "The Experience",
         "heading": "Imagine Their Surprise",
-        "text": "An unexpected Venmo payment arrives from Ghost Giver. They discover a cash surprise and a personal message from someone who chose to remain anonymous. Imagine their smile\u2014and their curiosity about who just made their day.",
+        "text": "An unexpected Venmo payment arrives from Ghost Giver. They discover a cash surprise and a personal message from someone who chose to remain anonymous. Imagine their smile—and their curiosity about who just made their day.",
         "button_label": "Choose an Amount",
-        "button_link": "shopify://collections/send-cash-via-venmo"
+        "button_link": "shopify://collections/send-cash",
+        "photo_preset": "venmo"
       }
     },
     "faq": {
@@ -126,10 +127,10 @@
       "type": "landing-final-cta",
       "settings": {
         "kicker": "Ghost someone...the good way",
-        "heading": "Ready to Make Someone\u2019s Day?",
-        "text": "Choose an amount, add a personal message, and we'll send the cash through Venmo from our account\u2014not yours. It's a fun and easy way to surprise someone anonymously.",
+        "heading": "Ready to Make Someone’s Day?",
+        "text": "Choose an amount, add a personal message, and we'll send the cash through Venmo from our account—not yours. It's a fun and easy way to surprise someone anonymously.",
         "button_label": "Choose an Amount",
-        "button_link": "shopify://collections/send-cash-via-venmo"
+        "button_link": "shopify://collections/send-cash"
       }
     }
   },

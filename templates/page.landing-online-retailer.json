@@ -60,7 +60,8 @@
         "heading": "Imagine Their Surprise",
         "text": "An unexpected gift arrives from an online retailer. Along with the gift, they discover instructions for retrieving a personal anonymous message. They visit the website provided, enter their Ghost Code, and uncover a thoughtful surprise that makes the gift even more memorable.",
         "button_label": "Get a Ghost Code",
-        "button_link": "shopify://collections/individual-code-via-e-tailers"
+        "button_link": "shopify://collections/individual-code-via-e-tailers",
+        "photo_preset": "retail"
       }
     },
     "faq": {
@@ -126,7 +127,7 @@
       "type": "landing-final-cta",
       "settings": {
         "kicker": "Ghost someone...the good way",
-        "heading": "Ready to Make Someone\u2019s Day?",
+        "heading": "Ready to Make Someone’s Day?",
         "text": "Make your next online gift even more personal. Get a Ghost Code, include it with the retailer's gift message, and let the recipient discover your anonymous message when their gift arrives.",
         "button_label": "Get a Ghost Code",
         "button_link": "shopify://collections/individual-code-via-e-tailers"
