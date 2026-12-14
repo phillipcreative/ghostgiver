@@ -78,35 +78,35 @@
           "type": "question",
           "settings": {
             "question": "What information do I need to send cash through Venmo?",
-            "answer": ""
+            "answer": "All you need is the recipient's Venmo @username. Please double-check that you've entered the correct username before completing checkout. Payments sent to the wrong Venmo account cannot be refunded."
           }
         },
         "q3": {
           "type": "question",
           "settings": {
             "question": "Can I include a personal anonymous message?",
-            "answer": ""
+            "answer": "Absolutely! You can include a written message of up to 250 characters with your cash gift. We'll include your message with the Venmo payment. Please note that depending on the recipient's Venmo privacy settings, the message may be visible to others. Avoid including any personal information you'd prefer to keep private."
           }
         },
         "q4": {
           "type": "question",
           "settings": {
             "question": "How long does it take for the recipient to receive the cash?",
-            "answer": ""
+            "answer": "Please allow up to 24 hours after checkout for Ghost Giver to process your order and send the cash through Venmo. Payments are not necessarily sent immediately after purchase."
           }
         },
         "q5": {
           "type": "question",
           "settings": {
-            "question": "Will I receive delivery confirmation or a thank you from the recipient?",
-            "answer": ""
+            "question": "Will I receive delivery confirmation or a thank-you from the recipient?",
+            "answer": "Not at this time. Unlike some of our other gifting options, Cash (Venmo) does not currently include delivery confirmation or the ability to receive a thank-you through Ghost Giver."
           }
         },
         "q6": {
           "type": "question",
           "settings": {
             "question": "How much does it cost to send cash through Venmo?",
-            "answer": ""
+            "answer": "You can send anywhere from $5 to $100. Ghost Giver charges a $4.99 processing fee in addition to the amount of cash you choose to send. Any applicable taxes will be calculated at checkout."
           }
         }
       },

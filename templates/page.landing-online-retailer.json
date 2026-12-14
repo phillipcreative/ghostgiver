@@ -78,35 +78,35 @@
           "type": "question",
           "settings": {
             "question": "What is a Ghost Code, and how does it work?",
-            "answer": ""
+            "answer": "A Ghost Code is a unique code that allows your recipient to retrieve your anonymous message. After purchasing a Ghost Code, you'll receive instructions for creating your message and including the code in the retailer's gift-message field. The recipient visits the website provided, enters the code, and retrieves your message."
           }
         },
         "q3": {
           "type": "question",
           "settings": {
             "question": "Which online retailers can I use?",
-            "answer": ""
+            "answer": "You can use Ghost Giver with online retailers that allow you to include a personalized gift message with your purchase, such as Amazon and other compatible retailers. Just make sure the retailer supports gift messages and provides enough space for the Ghost Code instructions."
           }
         },
         "q4": {
           "type": "question",
           "settings": {
             "question": "Can I include a text, audio, or video message?",
-            "answer": ""
+            "answer": "Yes! You can create a personalized text, audio, or video message through Ghost Giver. Your recipient uses the Ghost Code to access your message online, making your gift more personal than a traditional printed gift note."
           }
         },
         "q5": {
           "type": "question",
           "settings": {
-            "question": "Will I receive confirmation or a thank you from the recipient?",
-            "answer": ""
+            "question": "Will I receive confirmation or a thank-you from the recipient?",
+            "answer": "You may receive a confirmation text and email when the recipient retrieves your anonymous message, provided they don't uncheck the confirmation notification box. They can also choose to send you a personal thank-you through Ghost Giver without knowing who sent the gift."
           }
         },
         "q6": {
           "type": "question",
           "settings": {
             "question": "How much does a Ghost Code cost?",
-            "answer": ""
+            "answer": "A Ghost Code costs $4.99. This covers the Ghost Giver anonymous messaging experience. The gift itself, along with any applicable shipping charges, is purchased and paid for separately through your chosen online retailer."
           }
         }
       },

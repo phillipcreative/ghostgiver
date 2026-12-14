@@ -78,35 +78,35 @@
           "type": "question",
           "settings": {
             "question": "What is a Ghost Code, and how does it work?",
-            "answer": ""
+            "answer": "A Ghost Code is a unique code that allows your recipient to retrieve your anonymous message. After purchasing a Ghost Code, you'll receive instructions for creating your message and including the code with the food delivery. The recipient visits the website provided, enters the code, and retrieves your message."
           }
         },
         "q3": {
           "type": "question",
           "settings": {
             "question": "Which food delivery services can I use?",
-            "answer": ""
+            "answer": "You can use Ghost Giver with food delivery services that allow you to include a gift message or recipient-visible delivery instructions, such as DoorDash or other compatible services. Make sure the message will be shared with the recipient, not just the delivery driver, and that there's enough space for the Ghost Code instructions."
           }
         },
         "q4": {
           "type": "question",
           "settings": {
             "question": "Can I include a text, audio, or video message?",
-            "answer": ""
+            "answer": "Absolutely! You can create a personalized text, audio, or video message through Ghost Giver. Your recipient uses the Ghost Code to access your message online, adding a personal touch to their unexpected food delivery."
           }
         },
         "q5": {
           "type": "question",
           "settings": {
-            "question": "Will I receive confirmation or a thank you from the recipient?",
-            "answer": ""
+            "question": "Will I receive confirmation or a thank-you from the recipient?",
+            "answer": "You may receive a confirmation text and email when the recipient retrieves your anonymous message, provided they don't uncheck the confirmation notification box. They can also choose to send you a personal thank-you through Ghost Giver without knowing who sent the food."
           }
         },
         "q6": {
           "type": "question",
           "settings": {
             "question": "How much does a Ghost Code cost?",
-            "answer": ""
+            "answer": "A Ghost Code costs $4.99. This covers the Ghost Giver anonymous messaging experience. The food itself, along with any applicable delivery fees, taxes, and tips, is purchased and paid for separately through your chosen food delivery service."
           }
         }
       },

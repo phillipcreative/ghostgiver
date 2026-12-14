@@ -70,7 +70,7 @@
         "q1": {
           "type": "question",
           "settings": {
-            "question": "Will the recipient know who sent the gift?",
+            "question": "Will the recipient know who sent the gift card?",
             "answer": "Ghost Giver sends the text on your behalf without revealing your name or phone number. You can choose whether to include any hints about your identity in your personal message."
           }
         },
@@ -78,35 +78,35 @@
           "type": "question",
           "settings": {
             "question": "How does the recipient receive their digital gift card?",
-            "answer": ""
+            "answer": "They'll receive a text from Ghost Giver with a link to your anonymous message and instructions for retrieving their digital gift card. No physical gift or mailing address is required."
           }
         },
         "q3": {
           "type": "question",
           "settings": {
             "question": "Can I include a personal message with my gift card?",
-            "answer": ""
+            "answer": "Absolutely! After checkout, you'll receive instructions for creating your anonymous text, audio, or video message. It's a great way to make your gift more personal."
           }
         },
         "q4": {
           "type": "question",
           "settings": {
             "question": "Can the recipient send me a thank-you?",
-            "answer": ""
+            "answer": "Yes! The recipient can choose to send you a personal thank-you through Ghost Giver. You may also receive a confirmation text and email when they retrieve your anonymous message, provided they don't uncheck the confirmation notification box."
           }
         },
         "q5": {
           "type": "question",
           "settings": {
             "question": "What information do I need to send a gift card?",
-            "answer": ""
+            "answer": "You'll need the recipient's first and last name and mobile phone number. You can send a digital gift card without knowing their mailing address."
           }
         },
         "q6": {
           "type": "question",
           "settings": {
             "question": "How much does it cost to send a digital gift card?",
-            "answer": ""
+            "answer": "Ghost Giver charges a $4.99 processing fee, plus the amount of the gift card you select. Any applicable taxes will be calculated at checkout."
           }
         }
       },

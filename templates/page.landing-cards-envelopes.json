@@ -78,35 +78,35 @@
           "type": "question",
           "settings": {
             "question": "How do I create my personal anonymous message?",
-            "answer": ""
+            "answer": "It's easy! Follow the instructions printed on the back of your Ghost Giver card. Scan the setup QR code or visit setup.ghostgiver.com, enter your access code, and create a personalized written, audio, or video message. Once your message is ready, you're all set to Ghostgive!"
           }
         },
         "q3": {
           "type": "question",
           "settings": {
             "question": "How does the recipient retrieve my anonymous message?",
-            "answer": ""
+            "answer": "After creating your message, detach the bottom portion of the card, place it inside the matching envelope, and include it with your gift. The recipient can scan the QR code or visit message.ghostgiver.com and enter the access code printed on their portion of the card to retrieve your personal anonymous message."
           }
         },
         "q4": {
           "type": "question",
           "settings": {
             "question": "Will the recipient know who gave them the gift?",
-            "answer": ""
+            "answer": "Not through Ghost Giver, unless you choose to reveal your identity in your personal message. You control how and where you leave or deliver your gift, so be mindful of anything that might reveal who you are, such as a return address, personal note, or identifying information included with the gift."
           }
         },
         "q5": {
           "type": "question",
           "settings": {
-            "question": "Will I receive confirmation or a thank you from the recipient?",
-            "answer": ""
+            "question": "Will I receive confirmation or a thank-you from the recipient?",
+            "answer": "You may receive a confirmation text and email when the recipient retrieves your anonymous message, provided they don't uncheck the confirmation notification box. The recipient can also choose to send you a personal thank-you through Ghost Giver. Please note that message retrieval confirmation does not necessarily confirm physical delivery of your gift."
           }
         },
         "q6": {
           "type": "question",
           "settings": {
             "question": "How much do Ghost Giver Cards & Envelopes cost?",
-            "answer": ""
+            "answer": "A 12-pack of Ghost Giver cards and matching envelopes costs $19.99. Each card includes instructions for creating your anonymous message and a detachable portion for your recipient. Choose from our available card colors and foil-trimmed envelope options. Any applicable shipping charges and taxes are calculated at checkout."
           }
         }
       },
