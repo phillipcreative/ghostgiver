@@ -907,7 +907,7 @@
 
   /* Intro: text first, artwork below. */
   .gg-pp-intro {
-    padding: 26px 0 0;
+    padding: 26px 0 var(--pp-pad-bottom-mobile, 0);
   }
 
   .gg-pp-intro__inner {
@@ -1224,6 +1224,30 @@
 
   .gg-pp-illustration {
     width: min(calc(var(--pp-illustration-width) * var(--pp-mobile-illustration-scale)), 100%);
+  }
+
+  .gg-pp-illustration__caption {
+    top: 55.5%;
+    left: 27.5%;
+    width: 43%;
+    aspect-ratio: auto;
+    padding-bottom: 6px !important;
+  }
+
+  .gg-pp-illustration--email .gg-pp-illustration__caption {
+    top: 49%;
+    padding-bottom: 16px !important;
+  }
+
+  .gg-pp-illustration__caption-text {
+    font-size: 11px;
+    line-height: 13px;
+  }
+
+  .gg-pp-illustration__caption-note {
+    margin-top: 2px;
+    font-size: 11px;
+    line-height: 13px;
   }
 
   /* FAQ */

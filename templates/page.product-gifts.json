@@ -88,42 +88,42 @@
           "type": "question",
           "settings": {
             "question": "Will the recipient know who sent the gift?",
-            "answer": "Ghost Giver is designed to keep your identity private from the recipient. We send the gift on your behalf, and you decide whether to include any hints about who you are in your personal message."
+            "answer": "Not through Ghost Giver, unless you choose to reveal your identity in your personal message. We ship the gift on your behalf, so the package comes from Ghost Giver and not from you. Be mindful of anything you write that might give away who you are."
           }
         },
         "block_2": {
           "type": "question",
           "settings": {
-            "question": "How does the recipient receive their digital gift card?",
-            "answer": "Your gift includes a Ghost Giver message card with instructions for accessing your personal message online. The recipient can use their phone or computer to retrieve and enjoy your message."
+            "question": "How long does shipping take?",
+            "answer": "Your gift ships directly to the recipient after checkout. Delivery times depend on the recipient's shipping address and the shipping option you choose at checkout."
           }
         },
         "block_3": {
           "type": "question",
           "settings": {
-            "question": "Can I include a personal message with my gift card?",
-            "answer": "Absolutely! After checkout, you'll receive instructions for creating your anonymous written, audio, or video message. Your gift arrives with a Ghost Giver card and envelope that tell the recipient how to retrieve it."
+            "question": "How does the recipient retrieve my anonymous message?",
+            "answer": "After checkout, you'll create a personal anonymous written, audio, or video message. Your gift arrives with a Ghost Giver card and envelope that tell the recipient how to retrieve it. They can scan the QR code or visit the website printed on the card, then enter their access code."
           }
         },
         "block_4": {
           "type": "question",
           "settings": {
-            "question": "Can the recipient send me a thank-you?",
-            "answer": "Yes! The recipient can choose to send you a personal thank-you through Ghost Giver without knowing who sent the gift. You can also receive a confirmation text and email when they retrieve your anonymous message, provided they don't uncheck the confirmation notification box."
+            "question": "What's included in my gift package?",
+            "answer": "Each gift includes a signature Ghost Giver pouch with a jar of sweet treats, plus a Ghost Giver card and envelope with instructions for retrieving your anonymous message. The recipient doesn't need to do anything else to enjoy it."
           }
         },
         "block_5": {
           "type": "question",
           "settings": {
-            "question": "What information do I need to send a gift card?",
-            "answer": "You'll need to provide the recipient's name and a valid mailing address at checkout, since Ghost Giver ships the gift directly to them."
+            "question": "Will I receive confirmation or a thank-you from the recipient?",
+            "answer": "You may receive a confirmation text and email when the recipient retrieves your anonymous message, provided they don't uncheck the confirmation notification box. The recipient can also choose to send you a personal thank-you through Ghost Giver. Please note that message retrieval confirmation does not necessarily confirm physical delivery of your gift."
           }
         },
         "block_6": {
           "type": "question",
           "settings": {
-            "question": "How much does it cost to send a digital gift card?",
-            "answer": "The total cost depends on the gift you choose and the applicable shipping charges. You'll be able to review your total before completing your purchase."
+            "question": "How much does it cost to send a gift?",
+            "answer": "Each shipped gift costs $21.99. Any applicable shipping charges and taxes are calculated at checkout, so you can review your total before completing your purchase."
           }
         }
       },

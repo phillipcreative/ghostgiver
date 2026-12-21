@@ -10,6 +10,7 @@
       "type": "product-page-intro",
       "settings": {
         "art_preset": "email",
+        "padding_bottom_mobile": 84,
         "heading_lead": "Digital Gift Card ",
         "heading_accent": "(Email)",
         "text": "<p>Surprise someone with a digital gift card delivered by email—anonymously! Choose a gift card from one of our many merchants, select the amount you’d like to give, and enter the recipient’s name and email address. Ghost Giver—not you—will email them a link to your personal anonymous message and instructions for retrieving their digital gift card.</p>",

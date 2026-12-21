@@ -19,6 +19,7 @@
       assign art_width = 965
       assign art_height = 1100
       assign art_top = -13.998
+      assign mobile_art_scale = 0.5133
     when 'venmo'
       assign art_width = 965
       assign art_height = 1153
@@ -79,6 +80,7 @@
   style="
     --pp-pad-top: {{ section.settings.padding_top }}px;
     --pp-pad-bottom: {{ section.settings.padding_bottom }}px;
+    --pp-pad-bottom-mobile: {{ section.settings.padding_bottom_mobile }}px;
     --pp-intro-frame: {{ frame_size }}px;
     --pp-intro-offset: {{ frame_offset }}px;
     --pp-intro-gap: {{ frame_gap }}px;
@@ -91,6 +93,9 @@
     --pp-button-width: {{ section.settings.button_min_width }}px;
     --pp-button-font-size: {{ section.settings.button_font_size }}px;
     --pp-art-rise: {{ art_rise }};
+    {%- if mobile_art_scale != blank %}
+    --pp-mobile-art-scale: {{ mobile_art_scale }};
+    {%- endif %}
   "
 >
   <div class="gg-pp-intro__inner">
@@ -383,6 +388,16 @@
       "step": 1,
       "unit": "px",
       "default": 59
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Bottom padding (mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
     }
   ],
   "presets": [

@@ -10,6 +10,7 @@
       "type": "product-page-intro",
       "settings": {
         "art_preset": "venmo",
+        "padding_bottom_mobile": 96,
         "heading_lead": "Cash ",
         "heading_accent": "(Venmo)",
         "text": "<p>Want to surprise someone with cash while keeping your identity a mystery? Choose an amount from $5 to $100, enter the recipient’s Venmo @username, and add a personal anonymous message. After checkout, Ghost Giver sends the cash and your message from our own Venmo account—not yours. It’s a fun and easy way to brighten someone’s day without revealing who sent the surprise.</p><p>Please allow up to 24 hours after checkout for us to process your order and send the cash through Venmo.</p>",

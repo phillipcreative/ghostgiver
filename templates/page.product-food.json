@@ -10,6 +10,7 @@
       "type": "product-page-intro",
       "settings": {
         "art_preset": "food",
+        "padding_bottom_mobile": 62,
         "heading_lead": "Food Delivery ",
         "heading_accent": "(DoorDash, etc.)",
         "accent_size": 36,
