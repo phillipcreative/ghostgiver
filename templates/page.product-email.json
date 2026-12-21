@@ -1,0 +1,179 @@
+{
+  "sections": {
+    "banner": {
+      "type": "product-page-banner",
+      "settings": {
+        "heading": "Ways to ghostgive"
+      }
+    },
+    "intro": {
+      "type": "product-page-intro",
+      "settings": {
+        "art_preset": "email",
+        "heading_lead": "Digital Gift Card ",
+        "heading_accent": "(Email)",
+        "text": "<p>Surprise someone with a digital gift card delivered by email—anonymously! Choose a gift card from one of our many merchants, select the amount you’d like to give, and enter the recipient’s name and email address. Ghost Giver—not you—will email them a link to your personal anonymous message and instructions for retrieving their digital gift card.</p>",
+        "tighten_text": false,
+        "text_max_width": 695,
+        "note": "After checkout, you’ll receive instructions for creating your personal anonymous written, audio, or video message.",
+        "price": "$4.99 USD  +  AMOUNT OF GIFT CARD YOU CHOOSE",
+        "primary_label": "Choose a Gift Card",
+        "primary_link": "shopify://collections/digital-gift-card-via-email",
+        "secondary_label": "View Merchants",
+        "secondary_link": "shopify://collections/digital-gift-card-via-email",
+        "button_min_width": 300,
+        "button_font_size": 25
+      }
+    },
+    "steps": {
+      "type": "product-page-steps",
+      "settings": {
+        "intro": "Surprise someone with a digital gift card and a personal message—all anonymously.",
+        "card_style": "icon",
+        "columns": "4",
+        "illustration": "email",
+        "illustration_caption": "We’ll email your recipient a link to their surprise.",
+        "illustration_caption_note": "Sent from Ghost Giver (not you)."
+      },
+      "blocks": {
+        "block_1": {
+          "type": "step",
+          "settings": {
+            "title": "CHOOSE A CARD",
+            "text": "Choose a digital gift card from one of our many popular merchants.",
+            "icon": "card",
+            "text_width": 231
+          }
+        },
+        "block_2": {
+          "type": "step",
+          "settings": {
+            "title": "SET AMOUNT",
+            "text": "Select the amount you’d like to give.",
+            "icon": "amount",
+            "text_width": 239
+          }
+        },
+        "block_3": {
+          "type": "step",
+          "settings": {
+            "title": "ADD RECIPIENT DETAILS",
+            "text": "Enter the recipient’s name and email address.",
+            "icon": "recipient",
+            "text_width": 231
+          }
+        },
+        "block_4": {
+          "type": "step",
+          "settings": {
+            "title": "COMPLETE CHECKOUT",
+            "text": "Review your selection and complete your purchase.",
+            "icon": "checkout",
+            "text_width": 267
+          }
+        },
+        "block_5": {
+          "type": "step",
+          "settings": {
+            "title": "CREATE YOUR MESSAGE",
+            "text": "After checkout, create a personal anonymous written, audio, or video message to make your gift even more meaningful.",
+            "icon": "message",
+            "text_width": 267
+          }
+        },
+        "block_6": {
+          "type": "step",
+          "settings": {
+            "title": "WE EMAIL IT",
+            "text": "Ghost Giver emails your recipient a link to your anonymous message and instructions for retrieving their digital gift card.",
+            "icon": "email",
+            "text_width": 267
+          }
+        },
+        "block_7": {
+          "type": "step",
+          "settings": {
+            "title": "GET NOTIFIED",
+            "text": "You may receive confirmation when your recipient retrieves your anonymous message, unless they opt out. They can also choose to send you a personal thank-you through Ghost Giver.",
+            "icon": "notify",
+            "text_width": 275
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4",
+        "block_5",
+        "block_6",
+        "block_7"
+      ]
+    },
+    "faq": {
+      "type": "product-page-faq",
+      "settings": {
+        "kicker": "Common Questions",
+        "heading": "Frequently Asked"
+      },
+      "blocks": {
+        "block_1": {
+          "type": "question",
+          "settings": {
+            "question": "Will the recipient know who sent the gift card?",
+            "answer": "Ghost Giver sends the email on your behalf without revealing your name or email address. You can choose whether to include any hints about your identity in your personal message."
+          }
+        },
+        "block_2": {
+          "type": "question",
+          "settings": {
+            "question": "How does the recipient receive their digital gift card?",
+            "answer": "They'll receive an email from Ghost Giver with a link to your anonymous message and instructions for retrieving their digital gift card. No physical gift or mailing address is required."
+          }
+        },
+        "block_3": {
+          "type": "question",
+          "settings": {
+            "question": "Can I include a personal message with my gift card?",
+            "answer": "Absolutely! After checkout, you'll receive instructions for creating your anonymous text, audio, or video message. It's a great way to make your gift more personal."
+          }
+        },
+        "block_4": {
+          "type": "question",
+          "settings": {
+            "question": "Can the recipient send me a thank-you?",
+            "answer": "Yes! The recipient can choose to send you a personal thank-you through Ghost Giver. You may also receive a confirmation text and email when they retrieve your anonymous message, provided they don't uncheck the confirmation notification box."
+          }
+        },
+        "block_5": {
+          "type": "question",
+          "settings": {
+            "question": "What information do I need to send a gift card?",
+            "answer": "You'll need the recipient's first and last name and email address. You can send a digital gift card without knowing their mailing address."
+          }
+        },
+        "block_6": {
+          "type": "question",
+          "settings": {
+            "question": "How much does it cost to send a digital gift card?",
+            "answer": "Ghost Giver charges a $4.99 processing fee, plus the amount of the gift card you select. Any applicable taxes will be calculated at checkout."
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4",
+        "block_5",
+        "block_6"
+      ]
+    }
+  },
+  "order": [
+    "banner",
+    "intro",
+    "steps",
+    "faq"
+  ]
+}

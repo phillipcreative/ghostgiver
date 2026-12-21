@@ -1,0 +1,160 @@
+{
+  "sections": {
+    "banner": {
+      "type": "product-page-banner",
+      "settings": {
+        "heading": "Ways to ghostgive"
+      }
+    },
+    "intro": {
+      "type": "product-page-intro",
+      "settings": {
+        "art_preset": "printable",
+        "heading_lead": "Free Printable ",
+        "heading_accent": "Cards",
+        "subheading": "Want to Ghostgive on Your Own?",
+        "tighten_text": false,
+        "text_max_width": 689,
+        "subheading_gap": 25,
+        "text": "<p>It's easy! Choose your favorite Ghost Giver card, download it, print it, and attach it to anything you'd like to give. You can even write a personal message on the back. Leave a thoughtful surprise on someone's doorstep, brighten a coworker's day, or send an anonymous gift through the mail. It's entirely up to you!</p><p>It's also a great way to teach your kids the joy of giving—no strings attached.</p>",
+        "note": "Note: These free printable cards do not include Ghost Giver's digital messaging, real-time \"Got It\" confirmations, or the ability to receive thank-you messages through Ghost Giver."
+      }
+    },
+    "products": {
+      "type": "product-page-products",
+      "settings": {
+        "collection": "free-printable-cards-1",
+        "products_to_show": 16,
+        "subtitle": "Free Printable Card.",
+        "subtitle_regular": true
+      }
+    },
+    "steps": {
+      "type": "product-page-steps",
+      "settings": {
+        "intro": "Four simple steps to Ghostgive anything you want—your way.",
+        "intro_width": 600,
+        "intro_regular": true,
+        "card_style": "icon",
+        "columns": "4",
+        "card_min_height": 300,
+        "illustration": "none",
+        "kicker": "THE PROCESS",
+        "padding_top": 65
+      },
+      "blocks": {
+        "block_1": {
+          "type": "step",
+          "settings": {
+            "title": "CHOOSE & DOWNLOAD",
+            "text": "Choose your favorite Ghost Giver card design and download it for free.",
+            "icon": "printer",
+            "text_width": 253
+          }
+        },
+        "block_2": {
+          "type": "step",
+          "settings": {
+            "title": "PRINT & CUT",
+            "text": "Print your card in your preferred size—5 × 7 inches or 2.5 × 3.75 inches—then cut it out along the dotted lines.",
+            "icon": "copy",
+            "icon_scale": 92,
+            "text_width": 253
+          }
+        },
+        "block_3": {
+          "type": "step",
+          "settings": {
+            "title": "PERSONALIZE & ATTACH",
+            "text": "Add a handwritten message on the back if you'd like, then attach the card to your gift or include it with whatever you're giving.",
+            "icon": "documents",
+            "icon_scale": 83,
+            "text_width": 253
+          }
+        },
+        "block_4": {
+          "type": "step",
+          "settings": {
+            "title": "GHOSTGIVE",
+            "text": "Give your surprise to someone or leave it where they'll discover it. Want to remain anonymous? Be careful not to reveal your identity!",
+            "icon": "ghost",
+            "icon_scale": 96,
+            "text_width": 253
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4"
+      ]
+    },
+    "faq": {
+      "type": "product-page-faq",
+      "settings": {
+        "kicker": "Common Questions",
+        "heading": "Frequently Asked"
+      },
+      "blocks": {
+        "block_1": {
+          "type": "question",
+          "settings": {
+            "question": "What can I give with a Ghost Giver Free Printable Card?",
+            "answer": "Almost anything! Attach a printable card to a gift for a neighbor, leave a thoughtful surprise for a coworker, or include it with a small act of kindness. You choose the gift, how to give it, and who receives it."
+          }
+        },
+        "block_2": {
+          "type": "question",
+          "settings": {
+            "question": "How do I download and use a Free Printable Card?",
+            "answer": "Choose your favorite card design and download it. Print it in your preferred size, cut it out along the dotted lines, add a handwritten message on the back if you'd like, then attach it to your gift."
+          }
+        },
+        "block_3": {
+          "type": "question",
+          "settings": {
+            "question": "Can I include a personal message with my printable card?",
+            "answer": "Yes! Add a handwritten message on the back of your card before attaching it to your gift. Please note that Free Printable Cards do not include Ghost Giver's digital messaging."
+          }
+        },
+        "block_4": {
+          "type": "question",
+          "settings": {
+            "question": "Will the recipient know who sent the card?",
+            "answer": "Not unless you tell them. Ghost Giver does not add your name to a printable card, so be careful not to include anything with the gift that could reveal your identity."
+          }
+        },
+        "block_5": {
+          "type": "question",
+          "settings": {
+            "question": "Will I receive a confirmation or a thank-you from the recipient?",
+            "answer": "No. Free Printable Cards do not include real-time “Got It” confirmations or the ability to receive thank-you messages through Ghost Giver."
+          }
+        },
+        "block_6": {
+          "type": "question",
+          "settings": {
+            "question": "How much do Ghost Giver Free Printable Cards cost?",
+            "answer": "They're free! Simply download and print the card design of your choice."
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4",
+        "block_5",
+        "block_6"
+      ]
+    }
+  },
+  "order": [
+    "banner",
+    "intro",
+    "products",
+    "steps",
+    "faq"
+  ]
+}

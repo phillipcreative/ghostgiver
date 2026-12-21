@@ -1,0 +1,158 @@
+{
+  "sections": {
+    "banner": {
+      "type": "product-page-banner",
+      "settings": {
+        "heading": "Ways to ghostgive"
+      }
+    },
+    "intro": {
+      "type": "product-page-intro",
+      "settings": {
+        "art_preset": "food",
+        "heading_lead": "Food Delivery ",
+        "heading_accent": "(DoorDash, etc.)",
+        "accent_size": 36,
+        "text": "<p>Want to surprise someone with an anonymous food delivery? With Ghost Giver, you can add a personal anonymous message to a food order from a delivery service that supports gift messages.</p><p>Simply purchase your Ghost Code and create a personal written, audio, or video message. Then order food through a compatible delivery service and include your Ghost Code and message-retrieval instructions in the recipient’s gift message. They’ll be able to access your anonymous surprise without knowing who sent it—unless you choose to reveal yourself.</p>",
+        "text_max_width": 736,
+        "note": "Be sure your name or other identifying information isn’t included with the delivery if you want to remain anonymous.",
+        "price": "$4.99 USD — Ghost Code + Anonymous Message",
+        "price_size": 24,
+        "price_note": "Food and delivery costs are paid separately through your chosen delivery service.",
+        "primary_label": "Get Your Ghost Code",
+        "primary_link": "shopify://collections/food-delivery",
+        "secondary_label": "View Merchants",
+        "secondary_link": "shopify://collections/food-delivery",
+        "secondary_mobile_only": true,
+        "button_min_width": 320,
+        "button_font_size": 25
+      }
+    },
+    "steps": {
+      "type": "product-page-steps",
+      "settings": {
+        "intro": "Five simple steps to add a personal anonymous message to a food delivery.",
+        "card_style": "icon",
+        "columns": "3",
+        "number_style": "padded",
+        "card_min_height": 277,
+        "illustration": "food"
+      },
+      "blocks": {
+        "block_1": {
+          "type": "step",
+          "settings": {
+            "title": "PURCHASE YOUR GHOST CODE",
+            "text": "Purchase your Ghost Code through Ghost Giver for $4.99. You’ll receive setup instructions after checkout.",
+            "icon": "bag",
+            "icon_scale": 107
+          }
+        },
+        "block_2": {
+          "type": "step",
+          "settings": {
+            "title": "CREATE YOUR MESSAGE",
+            "text": "Follow the instructions to create a personal anonymous written, audio, or video message.",
+            "icon": "document"
+          }
+        },
+        "block_3": {
+          "type": "step",
+          "settings": {
+            "title": "CHOOSE YOUR FOOD DELIVERY",
+            "text": "Select a food delivery service that allows you to include a gift message for the recipient. Choose the food you’d like to send.",
+            "icon": "search"
+          }
+        },
+        "block_4": {
+          "type": "step",
+          "settings": {
+            "title": "ADD YOUR GHOST CODE",
+            "text": "Copy your Ghost Code and message-retrieval instructions into the recipient’s gift-message field, then complete your food delivery order.",
+            "icon": "copy"
+          }
+        },
+        "block_5": {
+          "type": "step",
+          "settings": {
+            "title": "GET NOTIFIED",
+            "text": "You may receive confirmation when the recipient retrieves your anonymous message, unless they opt out. They can also choose to send you a personal thank-you through Ghost Giver.",
+            "icon": "notify"
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4",
+        "block_5"
+      ]
+    },
+    "faq": {
+      "type": "product-page-faq",
+      "settings": {
+        "kicker": "Common Questions",
+        "heading": "Frequently Asked"
+      },
+      "blocks": {
+        "block_1": {
+          "type": "question",
+          "settings": {
+            "question": "Can I remain anonymous when sending food through a delivery service?",
+            "answer": "Ghost Giver allows you to include a personal anonymous message without revealing your identity through our service. However, the food delivery provider controls its own order details, delivery notifications, and receipts. Be sure to review the provider's options to ensure your name, email, or phone number isn't shared with the recipient."
+          }
+        },
+        "block_2": {
+          "type": "question",
+          "settings": {
+            "question": "What is a Ghost Code, and how does it work?",
+            "answer": "A Ghost Code is a unique code that allows your recipient to retrieve your anonymous message. After purchasing a Ghost Code, you'll receive instructions for creating your message and including the code with the food delivery. The recipient visits the website provided, enters the code, and retrieves your message."
+          }
+        },
+        "block_3": {
+          "type": "question",
+          "settings": {
+            "question": "Which food delivery services can I use?",
+            "answer": "You can use Ghost Giver with food delivery services that allow you to include a gift message or recipient-visible delivery instructions, such as DoorDash or other compatible services. Make sure the message will be shared with the recipient, not just the delivery driver, and that there's enough space for the Ghost Code instructions."
+          }
+        },
+        "block_4": {
+          "type": "question",
+          "settings": {
+            "question": "Can I include a text, audio, or video message?",
+            "answer": "Absolutely! You can create a personalized text, audio, or video message through Ghost Giver. Your recipient uses the Ghost Code to access your message online, adding a personal touch to their unexpected food delivery."
+          }
+        },
+        "block_5": {
+          "type": "question",
+          "settings": {
+            "question": "Will I receive confirmation or a thank-you from the recipient?",
+            "answer": "You may receive a confirmation text and email when the recipient retrieves your anonymous message, provided they don't uncheck the confirmation notification box. They can also choose to send you a personal thank-you through Ghost Giver without knowing who sent the food."
+          }
+        },
+        "block_6": {
+          "type": "question",
+          "settings": {
+            "question": "How much does a Ghost Code cost?",
+            "answer": "A Ghost Code costs $4.99. This covers the Ghost Giver anonymous messaging experience. The food itself, along with any applicable delivery fees, taxes, and tips, is purchased and paid for separately through your chosen food delivery service."
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4",
+        "block_5",
+        "block_6"
+      ]
+    }
+  },
+  "order": [
+    "banner",
+    "intro",
+    "steps",
+    "faq"
+  ]
+}

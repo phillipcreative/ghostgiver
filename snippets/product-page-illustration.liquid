@@ -1,0 +1,68 @@
+{%- comment -%}
+  Renders a How It Works illustration preset: glow, artwork and its overlay (caption or tiles).
+  Geometry lives in product-page.css and scales with container query units.
+
+  Accepts:
+  - name {String} 'text' | 'email' | 'retail' | 'food'
+  - caption {String} optional bold caption shown on the phone (text, email)
+  - caption_note {String} optional second caption line (email)
+  - alt {String} optional image alt text
+
+  Usage:
+  {% render 'product-page-illustration', name: 'text', caption: section.settings.illustration_caption %}
+{%- endcomment -%}
+
+{%- liquid
+  assign image_width = blank
+  case name
+    when 'text'
+      assign image_width = 1371
+      assign image_height = 1148
+    when 'email'
+      assign image_width = 1371
+      assign image_height = 1147
+    when 'retail'
+      assign image_width = 1536
+      assign image_height = 1024
+    when 'food'
+      assign image_width = 1312
+      assign image_height = 1199
+  endcase
+-%}
+
+{%- if image_width != blank -%}
+  <div class="gg-pp-illustration gg-pp-illustration--{{ name }}">
+    <span class="gg-pp-illustration__glow" aria-hidden="true"></span>
+    <img
+      class="gg-pp-illustration__image"
+      src="{{ 'product-page-illustration-' | append: name | append: '.webp' | asset_url }}"
+      alt="{{ alt | escape }}"
+      width="{{ image_width }}"
+      height="{{ image_height }}"
+      loading="lazy"
+    >
+    {%- case name -%}
+      {%- when 'text', 'email' -%}
+        {%- if caption != blank -%}
+          <p class="gg-pp-illustration__caption">
+            <span class="gg-pp-illustration__caption-text">{{ caption | escape }}</span>
+            {%- if caption_note != blank -%}
+              <span class="gg-pp-illustration__caption-note">{{ caption_note | escape }}</span>
+            {%- endif -%}
+          </p>
+        {%- endif -%}
+      {%- when 'retail' -%}
+        <span class="gg-pp-illustration__tile gg-pp-illustration__tile--teleflora" aria-hidden="true">teleflora</span>
+        {%- assign retail_tiles = 'gift,bag,note' | split: ',' -%}
+        {%- for tile in retail_tiles -%}
+          <span class="gg-pp-illustration__tile gg-pp-illustration__tile--{{ tile }}" aria-hidden="true">
+            <img src="{{ 'product-page-tile-' | append: tile | append: '.svg' | asset_url }}" alt="" width="45" height="45" loading="lazy">
+          </span>
+        {%- endfor -%}
+      {%- when 'food' -%}
+        <span class="gg-pp-illustration__tile gg-pp-illustration__tile--delivery" aria-hidden="true">
+          <img src="{{ 'product-page-tile-delivery.svg' | asset_url }}" alt="" width="40" height="40" loading="lazy">
+        </span>
+    {%- endcase -%}
+  </div>
+{%- endif -%}

@@ -1,0 +1,159 @@
+{
+  "sections": {
+    "banner": {
+      "type": "product-page-banner",
+      "settings": {
+        "heading": "Ways to ghostgive"
+      }
+    },
+    "intro": {
+      "type": "product-page-intro",
+      "settings": {
+        "art_preset": "physical",
+        "heading_lead": "Physical Cards & ",
+        "heading_accent": "Envelopes",
+        "subheading": "Want to Ghostgive on Your Own?",
+        "tighten_text": false,
+        "text_max_width": 696,
+        "text": "<p>Give anything you want, your way! Our 12-pack of full-color, foil-stamped Ghost Giver cards and matching envelopes lets you create your own anonymous giving moments. Leave a thoughtful surprise on a neighbor's doorstep, brighten a coworker's day, or give someone anything you choose.</p><p>Each card includes instructions for creating a personal anonymous message they can read, hear, or watch. Follow the instructions, detach the recipient's portion of the card, and place it inside the matching envelope to include with your gift. The recipient can scan the QR code or visit the website printed on the card, then enter their access code to retrieve your personal anonymous message.</p>"
+      }
+    },
+    "products": {
+      "type": "product-page-products",
+      "settings": {
+        "collection": "physical-cards-envelopes",
+        "products_to_show": 16,
+        "subtitle": "12-Pack of Cards & Envelopes."
+      }
+    },
+    "steps": {
+      "type": "product-page-steps",
+      "settings": {
+        "intro": "Five simple steps to Ghostgive anything you want—your way.",
+        "card_style": "icon",
+        "columns": "3",
+        "card_min_height": 293,
+        "illustration": "none",
+        "kicker": "THE PROCESS",
+        "padding_top": 66
+      },
+      "blocks": {
+        "block_1": {
+          "type": "step",
+          "settings": {
+            "title": "PURCHASE",
+            "text": "Choose your favorite 12-pack of Ghost Giver cards and matching envelopes, then complete checkout.",
+            "icon": "bag"
+          }
+        },
+        "block_2": {
+          "type": "step",
+          "settings": {
+            "title": "RECEIVE & CREATE",
+            "text": "When your cards arrive, scan the setup QR code or visit setup.ghostgiver.com. Enter your access code and create a personal anonymous written, audio, or video message.",
+            "icon": "envelope-download",
+            "text_width": 303
+          }
+        },
+        "block_3": {
+          "type": "step",
+          "settings": {
+            "title": "DETACH & ATTACH",
+            "text": "Detach the recipient's portion of the card, place it inside the matching envelope, and include it with whatever you're giving.",
+            "icon": "documents"
+          }
+        },
+        "block_4": {
+          "type": "step",
+          "settings": {
+            "title": "GHOSTGIVE",
+            "text": "Leave your gift somewhere they'll discover it, or give it however you choose—without revealing your identity.",
+            "icon": "ghost"
+          }
+        },
+        "block_5": {
+          "type": "step",
+          "settings": {
+            "title": "GET NOTIFIED",
+            "text": "You may receive a confirmation text or email when the recipient retrieves your anonymous message, unless they opt out. They can also choose to send you a personal thank-you through Ghost Giver.",
+            "icon": "notify",
+            "text_width": 298
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4",
+        "block_5"
+      ]
+    },
+    "faq": {
+      "type": "product-page-faq",
+      "settings": {
+        "kicker": "Common Questions",
+        "heading": "Frequently Asked"
+      },
+      "blocks": {
+        "block_1": {
+          "type": "question",
+          "settings": {
+            "question": "What can I give with Ghost Giver Cards & Envelopes?",
+            "answer": "Almost anything! Leave a thoughtful gift on a neighbor's doorstep, surprise a coworker, give someone a gift card, or brighten someone's day with a small act of kindness. Simply include a Ghost Giver card and envelope with whatever you're giving. You choose the gift, how to give it, and who receives it."
+          }
+        },
+        "block_2": {
+          "type": "question",
+          "settings": {
+            "question": "How do I create my personal anonymous message?",
+            "answer": "It's easy! Follow the instructions printed on the back of your Ghost Giver card. Scan the setup QR code or visit setup.ghostgiver.com, enter your access code, and create a personalized written, audio, or video message. Once your message is ready, you're all set to Ghostgive!"
+          }
+        },
+        "block_3": {
+          "type": "question",
+          "settings": {
+            "question": "How does the recipient retrieve my anonymous message?",
+            "answer": "After creating your message, detach the bottom portion of the card, place it inside the matching envelope, and include it with your gift. The recipient can scan the QR code or visit message.ghostgiver.com and enter the access code printed on their portion of the card to retrieve your personal anonymous message."
+          }
+        },
+        "block_4": {
+          "type": "question",
+          "settings": {
+            "question": "Will the recipient know who gave them the gift?",
+            "answer": "Not through Ghost Giver, unless you choose to reveal your identity in your personal message. You control how and where you leave or deliver your gift, so be mindful of anything that might reveal who you are, such as a return address, personal note, or identifying information included with the gift."
+          }
+        },
+        "block_5": {
+          "type": "question",
+          "settings": {
+            "question": "Will I receive confirmation or a thank-you from the recipient?",
+            "answer": "You may receive a confirmation text and email when the recipient retrieves your anonymous message, provided they don't uncheck the confirmation notification box. The recipient can also choose to send you a personal thank-you through Ghost Giver. Please note that message retrieval confirmation does not necessarily confirm physical delivery of your gift."
+          }
+        },
+        "block_6": {
+          "type": "question",
+          "settings": {
+            "question": "How much do Ghost Giver Cards & Envelopes cost?",
+            "answer": "A 12-pack of Ghost Giver cards and matching envelopes costs $19.99. Each card includes instructions for creating your anonymous message and a detachable portion for your recipient. Choose from our available card colors and foil-trimmed envelope options. Any applicable shipping charges and taxes are calculated at checkout."
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4",
+        "block_5",
+        "block_6"
+      ]
+    }
+  },
+  "order": [
+    "banner",
+    "intro",
+    "products",
+    "steps",
+    "faq"
+  ]
+}

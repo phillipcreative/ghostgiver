@@ -1,0 +1,116 @@
+{{ 'product-page.css' | asset_url | stylesheet_tag }}
+
+{%- assign products_collection = section.settings.collection -%}
+
+<section
+  class="gg-pp gg-pp-products{% if section.settings.subtitle_regular %} gg-pp-products--subtitle-regular{% endif %}"
+  style="
+    --pp-pad-top: {{ section.settings.padding_top }}px;
+    --pp-pad-bottom: {{ section.settings.padding_bottom }}px;
+    --pp-row-gap: {{ section.settings.row_gap }}px;
+  "
+>
+  {%- if products_collection != blank and products_collection.products_count > 0 -%}
+    <ul class="gg-pp-products__grid" role="list">
+      {%- for product in products_collection.products limit: section.settings.products_to_show -%}
+        {%- assign media_alt = product.featured_media.alt | default: product.title -%}
+        <li class="gg-pp-product">
+          <a class="gg-pp-product__link" href="{{ product.url }}">
+            <span class="gg-pp-product__media">
+              {%- if product.featured_media != blank -%}
+                {{
+                  product.featured_media
+                  | image_url: width: 600
+                  | image_tag:
+                    loading: 'lazy',
+                    widths: '300, 400, 600',
+                    sizes: '(min-width: 990px) 291px, (min-width: 768px) 30vw, 187px',
+                    alt: media_alt
+                }}
+              {%- endif -%}
+            </span>
+            <span class="gg-pp-product__title">{{ product.title | escape }}</span>
+            {%- if section.settings.subtitle != blank -%}
+              <span class="gg-pp-product__subtitle">{{ section.settings.subtitle | escape }}</span>
+            {%- endif -%}
+            <span class="gg-pp-product__price">{{ product.price | money }}</span>
+          </a>
+        </li>
+      {%- endfor -%}
+    </ul>
+  {%- elsif request.design_mode -%}
+    <p class="gg-pp-products__empty">Select a collection with products to show the grid.</p>
+  {%- endif -%}
+</section>
+
+{% schema %}
+{
+  "name": "Product page grid",
+  "settings": [
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection"
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "label": "Maximum products to show",
+      "min": 1,
+      "max": 24,
+      "step": 1,
+      "default": 16
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Product subtitle",
+      "info": "Shown under every product title, e.g. \"12-Pack of Cards & Envelopes.\""
+    },
+    {
+      "type": "checkbox",
+      "id": "subtitle_regular",
+      "label": "Use regular weight for subtitle",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "row_gap",
+      "label": "Row spacing (desktop)",
+      "min": 10,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "default": 42
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding (desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 9
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding (desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product page grid"
+    }
+  ],
+  "enabled_on": {
+    "templates": ["page"]
+  }
+}
+{% endschema %}

@@ -1,0 +1,140 @@
+{
+  "sections": {
+    "banner": {
+      "type": "product-page-banner",
+      "settings": {
+        "heading": "Ways to ghostgive"
+      }
+    },
+    "intro": {
+      "type": "product-page-intro",
+      "settings": {
+        "art_preset": "venmo",
+        "heading_lead": "Cash ",
+        "heading_accent": "(Venmo)",
+        "text": "<p>Want to surprise someone with cash while keeping your identity a mystery? Choose an amount from $5 to $100, enter the recipient’s Venmo @username, and add a personal anonymous message. After checkout, Ghost Giver sends the cash and your message from our own Venmo account—not yours. It’s a fun and easy way to brighten someone’s day without revealing who sent the surprise.</p><p>Please allow up to 24 hours after checkout for us to process your order and send the cash through Venmo.</p>",
+        "note": "Cash (Venmo) does not currently include delivery confirmation or the ability to receive a thank-you through Ghost Giver.",
+        "price": "$4.99 USD + AMOUNT OF CASH YOU CHOOSE",
+        "text_max_width": 723,
+        "primary_label": "Choose an Amount",
+        "primary_link": "shopify://collections/send-cash",
+        "button_min_width": 342,
+        "button_font_size": 28
+      }
+    },
+    "steps": {
+      "type": "product-page-steps",
+      "settings": {
+        "intro": "Four simple steps to send cash and a personal message through Venmo—anonymously.",
+        "card_style": "panel",
+        "illustration": "none",
+        "intro_width": 780
+      },
+      "blocks": {
+        "block_1": {
+          "type": "step",
+          "settings": {
+            "title": "CHOOSE AN AMOUNT",
+            "text": "Select how much cash you’d like to send, from $5 to $100.",
+            "art_preset": "venmo-1"
+          }
+        },
+        "block_2": {
+          "type": "step",
+          "settings": {
+            "title": "ENTER THEIR VENMO",
+            "text": "Enter the recipient’s Venmo @username. Double-check that you’ve entered the correct account.",
+            "art_preset": "venmo-2"
+          }
+        },
+        "block_3": {
+          "type": "step",
+          "settings": {
+            "title": "WRITE YOUR MESSAGE",
+            "text": "Add a personal anonymous written message of up to 250 characters to accompany your cash gift.",
+            "art_preset": "venmo-3"
+          }
+        },
+        "block_4": {
+          "type": "step",
+          "settings": {
+            "title": "WE SEND IT",
+            "text": "Complete checkout, and we’ll send the cash and your message from Ghost Giver’s own Venmo account—not yours. Please allow up to 24 hours for processing.",
+            "art_preset": "venmo-4"
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4"
+      ]
+    },
+    "faq": {
+      "type": "product-page-faq",
+      "settings": {
+        "kicker": "Common Questions",
+        "heading": "Frequently Asked"
+      },
+      "blocks": {
+        "block_1": {
+          "type": "question",
+          "settings": {
+            "question": "Will the recipient know who sent the money?",
+            "answer": "No. Ghost Giver sends the cash from our own Venmo account, not yours. The recipient will see Ghost Giver as the sender, without knowing who purchased the cash gift, unless you choose to reveal your identity in your personal message."
+          }
+        },
+        "block_2": {
+          "type": "question",
+          "settings": {
+            "question": "What information do I need to send cash through Venmo?",
+            "answer": "All you need is the recipient's Venmo @username. Please double-check that you've entered the correct username before completing checkout. Payments sent to the wrong Venmo account cannot be refunded."
+          }
+        },
+        "block_3": {
+          "type": "question",
+          "settings": {
+            "question": "Can I include a personal anonymous message?",
+            "answer": "Absolutely! You can include a written message of up to 250 characters with your cash gift. We'll include your message with the Venmo payment. Please note that depending on the recipient's Venmo privacy settings, the message may be visible to others. Avoid including any personal information you'd prefer to keep private."
+          }
+        },
+        "block_4": {
+          "type": "question",
+          "settings": {
+            "question": "How long does it take for the recipient to receive the cash?",
+            "answer": "Please allow up to 24 hours after checkout for Ghost Giver to process your order and send the cash through Venmo. Payments are not necessarily sent immediately after purchase."
+          }
+        },
+        "block_5": {
+          "type": "question",
+          "settings": {
+            "question": "Will I receive delivery confirmation or a thank-you from the recipient?",
+            "answer": "Not at this time. Unlike some of our other gifting options, Cash (Venmo) does not currently include delivery confirmation or the ability to receive a thank-you through Ghost Giver."
+          }
+        },
+        "block_6": {
+          "type": "question",
+          "settings": {
+            "question": "How much does it cost to send cash through Venmo?",
+            "answer": "You can send anywhere from $5 to $100. Ghost Giver charges a $4.99 processing fee in addition to the amount of cash you choose to send. Any applicable taxes will be calculated at checkout."
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4",
+        "block_5",
+        "block_6"
+      ]
+    }
+  },
+  "order": [
+    "banner",
+    "intro",
+    "steps",
+    "faq"
+  ]
+}

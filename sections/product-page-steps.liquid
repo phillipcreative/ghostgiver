@@ -1,0 +1,410 @@
+{{ 'product-page.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign card_style = section.settings.card_style
+  assign illustration = section.settings.illustration
+-%}
+
+<section
+  class="gg-pp gg-pp-steps gg-pp-steps--{{ card_style }} gg-pp-steps--columns-{{ section.settings.columns }}"
+  style="
+    --pp-pad-top: {{ section.settings.padding_top }}px;
+    --pp-pad-bottom: {{ section.settings.padding_bottom }}px;
+    --pp-steps-intro-width: {{ section.settings.intro_width }}px;
+    --pp-list-spacing: {{ section.settings.list_spacing }}px;
+    --pp-card-min-height: {{ section.settings.card_min_height }}px;
+    --pp-card-pad-bottom: {{ section.settings.card_padding_bottom }}px;
+    --pp-illustration-spacing: {{ section.settings.illustration_spacing }}px;
+  "
+>
+  <div class="gg-pp-steps__header">
+    {%- if section.settings.kicker != blank -%}
+      <p class="gg-pp-kicker">{{ section.settings.kicker | escape }}</p>
+    {%- endif -%}
+    <h2 class="gg-pp-heading">
+      {{- section.settings.heading_lead | escape -}}
+      {%- if section.settings.heading_accent != blank %}
+        <span class="gg-pp-heading__accent">{{ section.settings.heading_accent | escape }}</span>
+      {%- endif -%}
+    </h2>
+    {%- if section.settings.intro != blank -%}
+      <p class="gg-pp-steps__intro{% if section.settings.intro_regular %} gg-pp-steps__intro--regular{% endif %}">
+        {{- section.settings.intro | escape -}}
+      </p>
+    {%- endif -%}
+  </div>
+
+  {%- if section.blocks.size > 0 -%}
+    <ol class="gg-pp-steps__list" role="list">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign step_number = forloop.index | prepend: '0' | slice: -2, 2
+          assign title_number = forloop.index
+          if section.settings.number_style == 'padded'
+            assign title_number = step_number
+          endif
+
+          assign art_width = blank
+          case block.settings.art_preset
+            when 'gifts-1', 'gifts-3'
+              assign art_width = 524
+              assign art_height = 349
+            when 'gifts-2'
+              assign art_width = 524
+              assign art_height = 291
+            when 'gifts-4'
+              assign art_width = 319
+              assign art_height = 400
+            when 'venmo-1', 'venmo-2', 'venmo-3', 'venmo-4'
+              assign art_width = 582
+              assign art_height = 454
+          endcase
+          assign art_file = block.settings.art_preset | replace: '-', '-step-' | prepend: 'product-page-' | append: '.webp'
+        -%}
+        <li
+          class="gg-pp-step"
+          style="--pp-step-text-width: {{ block.settings.text_width }}px;"
+          {{ block.shopify_attributes }}
+        >
+          {%- if card_style == 'icon' -%}
+            {%- render 'product-page-icon', icon: block.settings.icon, scale: block.settings.icon_scale -%}
+            <span class="gg-pp-step__badge" aria-hidden="true">{{ forloop.index }}</span>
+            <h3 class="gg-pp-step__title">
+              {%- if section.settings.number_style != 'none' -%}
+                <span class="gg-pp-step__number">{{ title_number }}.&nbsp;</span>
+              {%- endif -%}
+              {{- block.settings.title | escape -}}
+            </h3>
+          {%- else -%}
+            <span class="gg-pp-step__badge" aria-hidden="true">{{ step_number }}</span>
+            <div class="gg-pp-step__media">
+              {%- if block.settings.image != blank -%}
+                {{
+                  block.settings.image
+                  | image_url: width: 600
+                  | image_tag: loading: 'lazy', widths: '300, 600', sizes: '291px', alt: block.settings.image.alt
+                }}
+              {%- elsif art_width != blank -%}
+                <img
+                  src="{{ art_file | asset_url }}"
+                  alt=""
+                  width="{{ art_width }}"
+                  height="{{ art_height }}"
+                  loading="lazy"
+                >
+              {%- endif -%}
+            </div>
+            <h3 class="gg-pp-step__title">{{ block.settings.title | escape }}</h3>
+          {%- endif -%}
+
+          {%- if block.settings.text != blank -%}
+            <p class="gg-pp-step__text">{{ block.settings.text | escape }}</p>
+          {%- endif -%}
+
+          {%- unless forloop.last -%}
+            <span class="gg-pp-step__connector" aria-hidden="true"></span>
+          {%- endunless -%}
+        </li>
+      {%- endfor -%}
+    </ol>
+  {%- endif -%}
+
+  {%- if illustration != 'none' -%}
+    <div class="gg-pp-steps__illustration">
+      {%- render 'product-page-illustration',
+        name: illustration,
+        caption: section.settings.illustration_caption,
+        caption_note: section.settings.illustration_caption_note,
+        alt: section.settings.illustration_alt
+      -%}
+    </div>
+  {%- endif -%}
+</section>
+
+{% schema %}
+{
+  "name": "Product page steps",
+  "settings": [
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Kicker",
+      "default": "The Process"
+    },
+    {
+      "type": "text",
+      "id": "heading_lead",
+      "label": "Heading",
+      "default": "How It"
+    },
+    {
+      "type": "text",
+      "id": "heading_accent",
+      "label": "Heading accent",
+      "default": "Works"
+    },
+    {
+      "type": "textarea",
+      "id": "intro",
+      "label": "Intro"
+    },
+    {
+      "type": "checkbox",
+      "id": "intro_regular",
+      "label": "Use regular weight for intro",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "intro_width",
+      "label": "Intro width (desktop)",
+      "min": 580,
+      "max": 780,
+      "step": 2,
+      "unit": "px",
+      "default": 738
+    },
+    {
+      "type": "header",
+      "content": "Cards"
+    },
+    {
+      "type": "select",
+      "id": "card_style",
+      "label": "Card style",
+      "options": [
+        { "value": "icon", "label": "Icon" },
+        { "value": "image", "label": "Image" },
+        { "value": "panel", "label": "Purple panel" }
+      ],
+      "default": "icon"
+    },
+    {
+      "type": "select",
+      "id": "columns",
+      "label": "Columns (icon cards)",
+      "options": [
+        { "value": "3", "label": "3" },
+        { "value": "4", "label": "4" }
+      ],
+      "default": "4"
+    },
+    {
+      "type": "select",
+      "id": "number_style",
+      "label": "Step number in titles (icon cards)",
+      "options": [
+        { "value": "plain", "label": "1." },
+        { "value": "padded", "label": "01." },
+        { "value": "none", "label": "None" }
+      ],
+      "default": "plain"
+    },
+    {
+      "type": "range",
+      "id": "card_min_height",
+      "label": "Card minimum height (icon cards)",
+      "min": 200,
+      "max": 300,
+      "step": 1,
+      "unit": "px",
+      "default": 245
+    },
+    {
+      "type": "range",
+      "id": "card_padding_bottom",
+      "label": "Card bottom padding (icon cards)",
+      "min": 0,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "list_spacing",
+      "label": "Space above cards (desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 46
+    },
+    {
+      "type": "header",
+      "content": "Illustration"
+    },
+    {
+      "type": "select",
+      "id": "illustration",
+      "label": "Illustration",
+      "options": [
+        { "value": "none", "label": "None" },
+        { "value": "text", "label": "Digital gift card (text)" },
+        { "value": "email", "label": "Digital gift card (email)" },
+        { "value": "retail", "label": "Online retailers" },
+        { "value": "food", "label": "Food delivery" }
+      ],
+      "default": "none"
+    },
+    {
+      "type": "text",
+      "id": "illustration_caption",
+      "label": "Phone caption",
+      "info": "Text and email illustrations only."
+    },
+    {
+      "type": "text",
+      "id": "illustration_caption_note",
+      "label": "Phone caption note"
+    },
+    {
+      "type": "text",
+      "id": "illustration_alt",
+      "label": "Illustration alt text"
+    },
+    {
+      "type": "range",
+      "id": "illustration_spacing",
+      "label": "Space above illustration (desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 37
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding (desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 13
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding (desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 29
+    }
+  ],
+  "blocks": [
+    {
+      "type": "step",
+      "name": "Step",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Step title"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": "Describe this step."
+        },
+        {
+          "type": "range",
+          "id": "text_width",
+          "label": "Text width (desktop)",
+          "min": 220,
+          "max": 320,
+          "step": 1,
+          "unit": "px",
+          "default": 282
+        },
+        {
+          "type": "header",
+          "content": "Icon cards"
+        },
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            { "value": "card", "label": "Card" },
+            { "value": "amount", "label": "Amount" },
+            { "value": "recipient", "label": "Recipient" },
+            { "value": "checkout", "label": "Checkout" },
+            { "value": "message", "label": "Message" },
+            { "value": "text-message", "label": "Text message" },
+            { "value": "notify", "label": "Notification" },
+            { "value": "email", "label": "Email" },
+            { "value": "bag", "label": "Shopping bag" },
+            { "value": "document", "label": "Document" },
+            { "value": "search", "label": "Search" },
+            { "value": "copy", "label": "Copy" },
+            { "value": "envelope-download", "label": "Envelope" },
+            { "value": "documents", "label": "Documents" },
+            { "value": "printer", "label": "Printer" },
+            { "value": "ghost", "label": "Ghost" }
+          ],
+          "default": "card"
+        },
+        {
+          "type": "range",
+          "id": "icon_scale",
+          "label": "Icon size",
+          "min": 50,
+          "max": 150,
+          "step": 1,
+          "unit": "%",
+          "default": 100
+        },
+        {
+          "type": "header",
+          "content": "Image and panel cards"
+        },
+        {
+          "type": "select",
+          "id": "art_preset",
+          "label": "Artwork preset",
+          "options": [
+            { "value": "none", "label": "None" },
+            { "value": "gifts-1", "label": "Gifts: choose a gift" },
+            { "value": "gifts-2", "label": "Gifts: create your message" },
+            { "value": "gifts-3", "label": "Gifts: we ship it" },
+            { "value": "gifts-4", "label": "Gifts: get notified" },
+            { "value": "venmo-1", "label": "Venmo: choose an amount" },
+            { "value": "venmo-2", "label": "Venmo: enter their Venmo" },
+            { "value": "venmo-3", "label": "Venmo: write your message" },
+            { "value": "venmo-4", "label": "Venmo: we send it" }
+          ],
+          "default": "none"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Custom image",
+          "info": "Replaces the artwork preset."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product page steps",
+      "blocks": [
+        { "type": "step" },
+        { "type": "step" },
+        { "type": "step" }
+      ]
+    }
+  ],
+  "enabled_on": {
+    "templates": ["page"]
+  }
+}
+{% endschema %}

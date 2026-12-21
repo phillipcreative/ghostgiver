@@ -1,0 +1,81 @@
+{%- comment -%}
+  Renders a How It Works step icon: a white glyph centered in a purple circle.
+  Glyph sizes and offsets are fractions of the 72.129px Figma circle, so they scale with --pp-icon-size.
+
+  Accepts:
+  - icon {String} glyph name, e.g. 'card', 'amount', 'ghost'
+  - scale {Number} optional glyph size in percent (default 100)
+
+  Usage:
+  {% render 'product-page-icon', icon: block.settings.icon, scale: block.settings.icon_scale %}
+{%- endcomment -%}
+
+{%- liquid
+  assign glyph_width = blank
+  assign glyph_x = 0
+  assign glyph_y = 0
+  assign glyph_natural_width = 96
+  assign glyph_natural_height = 96
+
+  case icon
+    when 'card'
+      assign glyph_width = 0.5806
+      assign glyph_y = 0.0139
+    when 'amount'
+      assign glyph_width = 0.5379
+    when 'recipient'
+      assign glyph_width = 0.4575
+    when 'checkout'
+      assign glyph_width = 0.5546
+      assign glyph_y = 0.0139
+    when 'message'
+      assign glyph_width = 0.513
+      assign glyph_y = 0.0347
+    when 'text-message'
+      assign glyph_width = 0.6793
+      assign glyph_x = 0.0555
+    when 'notify'
+      assign glyph_width = 0.4575
+    when 'email'
+      assign glyph_width = 0.5705
+    when 'bag'
+      assign glyph_width = 0.6078
+    when 'document'
+      assign glyph_width = 0.5823
+    when 'search'
+      assign glyph_width = 0.6041
+    when 'copy'
+      assign glyph_width = 0.6009
+    when 'envelope-download'
+      assign glyph_width = 0.8047
+      assign glyph_x = -0.0277
+      assign glyph_y = -0.0347
+    when 'documents'
+      assign glyph_width = 0.6655
+    when 'printer'
+      assign glyph_width = 0.5546
+    when 'ghost'
+      assign glyph_width = 0.8366
+      assign glyph_y = -0.0208
+      assign glyph_natural_width = 121
+      assign glyph_natural_height = 111
+  endcase
+
+  assign glyph_scale = scale | default: 100 | divided_by: 100.0
+-%}
+
+{%- if glyph_width != blank -%}
+  <span
+    class="gg-pp-icon"
+    style="--pp-glyph-width: {{ glyph_width | times: glyph_scale }}; --pp-glyph-x: {{ glyph_x }}; --pp-glyph-y: {{ glyph_y }};"
+  >
+    <img
+      class="gg-pp-icon__glyph"
+      src="{{ 'product-page-icon-' | append: icon | append: '.png' | asset_url }}"
+      alt=""
+      width="{{ glyph_natural_width }}"
+      height="{{ glyph_natural_height }}"
+      loading="lazy"
+    >
+  </span>
+{%- endif -%}

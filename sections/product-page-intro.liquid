@@ -1,0 +1,398 @@
+{{ 'product-page.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign art_preset = section.settings.art_preset
+  assign art_width = blank
+  assign art_left = 0
+  assign art_top = 0
+  assign art_scale = 100.057
+  assign frame_size = 482.225
+  assign frame_offset = 103
+  assign frame_gap = 42
+
+  case art_preset
+    when 'text'
+      assign art_width = 965
+      assign art_height = 1165
+      assign art_top = -20.737
+    when 'retail'
+      assign art_width = 965
+      assign art_height = 1100
+      assign art_top = -13.998
+    when 'venmo'
+      assign art_width = 965
+      assign art_height = 1153
+      assign art_top = -19.493
+    when 'food'
+      assign art_width = 965
+      assign art_height = 1189
+      assign art_top = -23.226
+    when 'email'
+      assign art_width = 1310
+      assign art_height = 969
+      assign art_left = -11.613
+      assign art_scale = 135.829
+    when 'gifts'
+      assign art_width = 974
+      assign art_height = 1022
+      assign art_top = -5.56
+      assign art_scale = 100.62
+      assign frame_size = 484
+      assign frame_offset = 88
+      assign frame_gap = 70
+    when 'physical'
+      assign art_width = 1002
+      assign art_height = 1064
+      assign art_left = -3.512
+      assign art_top = -9.917
+      assign art_scale = 103.512
+      assign frame_size = 484
+      assign frame_offset = 96
+      assign frame_gap = 62
+    when 'printable'
+      assign art_width = 969
+      assign art_height = 996
+      assign art_scale = 100.103
+      assign frame_size = 484
+      assign frame_offset = 88
+      assign frame_gap = 74
+  endcase
+
+  assign art_rise = art_top | abs | divided_by: 100.0
+  if section.settings.image != blank
+    assign art_rise = 0
+  endif
+
+  assign show_primary = false
+  if section.settings.primary_label != blank and section.settings.primary_link != blank
+    assign show_primary = true
+  endif
+
+  assign show_secondary = false
+  if section.settings.secondary_label != blank and section.settings.secondary_link != blank
+    assign show_secondary = true
+  endif
+-%}
+
+<section
+  class="gg-pp gg-pp-intro"
+  style="
+    --pp-pad-top: {{ section.settings.padding_top }}px;
+    --pp-pad-bottom: {{ section.settings.padding_bottom }}px;
+    --pp-intro-frame: {{ frame_size }}px;
+    --pp-intro-offset: {{ frame_offset }}px;
+    --pp-intro-gap: {{ frame_gap }}px;
+    --pp-intro-text-width: {{ section.settings.text_max_width }}px;
+    --pp-intro-text-gap: {{ section.settings.text_gap }}px;
+    --pp-intro-subheading-gap: {{ section.settings.subheading_gap }}px;
+    --pp-intro-accent-size: {{ section.settings.accent_size }}px;
+    --pp-intro-note-size: {{ section.settings.note_size }}px;
+    --pp-intro-price-size: {{ section.settings.price_size }}px;
+    --pp-button-width: {{ section.settings.button_min_width }}px;
+    --pp-button-font-size: {{ section.settings.button_font_size }}px;
+    --pp-art-rise: {{ art_rise }};
+  "
+>
+  <div class="gg-pp-intro__inner">
+    <div class="gg-pp-intro__media">
+      {%- if section.settings.image != blank -%}
+        {{
+          section.settings.image
+          | image_url: width: 1000
+          | image_tag:
+            class: 'gg-pp-intro__photo',
+            alt: section.settings.image_alt,
+            sizes: '(min-width: 990px) 484px, 266px',
+            widths: '400, 600, 800, 1000'
+        }}
+      {%- elsif art_width != blank -%}
+        <img
+          class="gg-pp-intro__art"
+          src="{{ 'product-page-intro-' | append: art_preset | append: '.webp' | asset_url }}"
+          alt="{{ section.settings.image_alt | escape }}"
+          width="{{ art_width }}"
+          height="{{ art_height }}"
+          style="--pp-art-left: {{ art_left }}%; --pp-art-top: {{ art_top }}%; --pp-art-width: {{ art_scale }}%;"
+          fetchpriority="high"
+        >
+      {%- endif -%}
+    </div>
+
+    <div class="gg-pp-intro__content{% if section.settings.tighten_text %} gg-pp-intro__content--tight{% endif %}">
+      <h1 class="gg-pp-intro__title">
+        {{- section.settings.heading_lead | escape -}}
+        {%- if section.settings.heading_accent != blank %}
+          <span class="gg-pp-intro__accent">{{ section.settings.heading_accent | escape }}</span>
+        {%- endif -%}
+      </h1>
+
+      {%- if section.settings.subheading != blank -%}
+        <p class="gg-pp-intro__subheading">{{ section.settings.subheading | escape }}</p>
+      {%- endif -%}
+
+      {%- if section.settings.text != blank -%}
+        <div class="gg-pp-intro__text">{{ section.settings.text }}</div>
+      {%- endif -%}
+
+      {%- if section.settings.note != blank -%}
+        <p class="gg-pp-intro__note">{{ section.settings.note | escape }}</p>
+      {%- endif -%}
+
+      {%- if section.settings.price != blank -%}
+        <p class="gg-pp-intro__price">{{ section.settings.price | escape }}</p>
+      {%- endif -%}
+
+      {%- if section.settings.price_note != blank -%}
+        <p class="gg-pp-intro__price-note">{{ section.settings.price_note | escape }}</p>
+      {%- endif -%}
+
+      {%- if show_primary or show_secondary -%}
+        <div class="gg-pp-intro__buttons">
+          {%- if show_primary -%}
+            <a class="gg-pp-button" href="{{ section.settings.primary_link }}">
+              {{- section.settings.primary_label | escape -}}
+            </a>
+          {%- endif -%}
+          {%- if show_secondary -%}
+            <a
+              class="gg-pp-button gg-pp-button--secondary{% if section.settings.secondary_mobile_only %} gg-pp-button--mobile-only{% endif %}"
+              href="{{ section.settings.secondary_link }}"
+            >
+              {{- section.settings.secondary_label | escape -}}
+            </a>
+          {%- endif -%}
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Product page intro",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Artwork"
+    },
+    {
+      "type": "select",
+      "id": "art_preset",
+      "label": "Artwork preset",
+      "options": [
+        { "value": "text", "label": "Digital gift card (text)" },
+        { "value": "email", "label": "Digital gift card (email)" },
+        { "value": "retail", "label": "Online retailers" },
+        { "value": "food", "label": "Food delivery" },
+        { "value": "venmo", "label": "Cash (Venmo)" },
+        { "value": "gifts", "label": "Gifts (shipped)" },
+        { "value": "physical", "label": "Physical cards & envelopes" },
+        { "value": "printable", "label": "Free printable cards" }
+      ],
+      "default": "text"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Custom image",
+      "info": "Replaces the artwork preset with a framed photo."
+    },
+    {
+      "type": "text",
+      "id": "image_alt",
+      "label": "Image alt text"
+    },
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "text",
+      "id": "heading_lead",
+      "label": "Heading",
+      "default": "Digital Gift Card"
+    },
+    {
+      "type": "text",
+      "id": "heading_accent",
+      "label": "Heading accent",
+      "default": "(Text)"
+    },
+    {
+      "type": "range",
+      "id": "accent_size",
+      "label": "Heading accent size (desktop)",
+      "min": 24,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "<p>Describe this way to ghostgive.</p>"
+    },
+    {
+      "type": "checkbox",
+      "id": "tighten_text",
+      "label": "Tighten text letter spacing",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "note",
+      "label": "Note"
+    },
+    {
+      "type": "range",
+      "id": "note_size",
+      "label": "Note size (desktop)",
+      "min": 14,
+      "max": 22,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "text",
+      "id": "price",
+      "label": "Price"
+    },
+    {
+      "type": "range",
+      "id": "price_size",
+      "label": "Price size (desktop)",
+      "min": 16,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "default": 19
+    },
+    {
+      "type": "text",
+      "id": "price_note",
+      "label": "Price note"
+    },
+    {
+      "type": "header",
+      "content": "Buttons"
+    },
+    {
+      "type": "text",
+      "id": "primary_label",
+      "label": "Primary button label"
+    },
+    {
+      "type": "url",
+      "id": "primary_link",
+      "label": "Primary button link"
+    },
+    {
+      "type": "text",
+      "id": "secondary_label",
+      "label": "Secondary button label"
+    },
+    {
+      "type": "url",
+      "id": "secondary_link",
+      "label": "Secondary button link"
+    },
+    {
+      "type": "checkbox",
+      "id": "secondary_mobile_only",
+      "label": "Show secondary button on mobile only",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "button_min_width",
+      "label": "Button minimum width (desktop)",
+      "min": 200,
+      "max": 400,
+      "step": 2,
+      "unit": "px",
+      "default": 272
+    },
+    {
+      "type": "range",
+      "id": "button_font_size",
+      "label": "Button text size (desktop)",
+      "min": 18,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "default": 25
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "text_max_width",
+      "label": "Text width (desktop)",
+      "min": 640,
+      "max": 740,
+      "step": 1,
+      "unit": "px",
+      "default": 684
+    },
+    {
+      "type": "range",
+      "id": "text_gap",
+      "label": "Paragraph spacing (desktop)",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 27
+    },
+    {
+      "type": "range",
+      "id": "subheading_gap",
+      "label": "Subheading to text spacing (desktop)",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 10
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding (desktop)",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 124
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding (desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 59
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product page intro"
+    }
+  ],
+  "enabled_on": {
+    "templates": ["page"]
+  }
+}
+{% endschema %}
+

@@ -1,0 +1,60 @@
+{{ 'product-page.css' | asset_url | stylesheet_tag }}
+
+<section class="gg-pp gg-pp-banner">
+  <img
+    class="gg-pp-banner__sky"
+    src="{{ 'product-page-banner-sky.webp' | asset_url }}"
+    alt=""
+    width="2172"
+    height="724"
+    fetchpriority="high"
+  >
+  <span class="gg-pp-banner__house" aria-hidden="true">
+    <img
+      src="{{ 'product-page-banner-house.webp' | asset_url }}"
+      alt=""
+      width="1450"
+      height="912"
+      fetchpriority="high"
+    >
+  </span>
+  <img
+    class="gg-pp-banner__tree"
+    src="{{ 'product-page-banner-tree.svg' | asset_url }}"
+    alt=""
+    width="143"
+    height="315"
+  >
+  <img
+    class="gg-pp-banner__ghost"
+    src="{{ 'product-page-banner-ghost.webp' | asset_url }}"
+    alt=""
+    width="632"
+    height="594"
+  >
+  {%- if section.settings.heading != blank -%}
+    <p class="gg-pp-banner__title">{{ section.settings.heading | escape }}</p>
+  {%- endif -%}
+</section>
+
+{% schema %}
+{
+  "name": "Product page banner",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Ways to ghostgive"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product page banner"
+    }
+  ],
+  "enabled_on": {
+    "templates": ["page"]
+  }
+}
+{% endschema %}

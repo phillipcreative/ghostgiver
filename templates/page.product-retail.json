@@ -1,0 +1,156 @@
+{
+  "sections": {
+    "banner": {
+      "type": "product-page-banner",
+      "settings": {
+        "heading": "Ways to ghostgive"
+      }
+    },
+    "intro": {
+      "type": "product-page-intro",
+      "settings": {
+        "art_preset": "retail",
+        "heading_lead": "Online Retailers ",
+        "heading_accent": "(Amazon, etc.)",
+        "accent_size": 32,
+        "text": "<p>Want to surprise someone with a gift from an online retailer—anonymously? With Ghost Giver, you can add a personal anonymous message to gifts purchased from online retailers that allow you to include a gift message with the delivery.</p><p>Simply purchase your Ghost Code and create a personal written, audio, or video message using the instructions provided after checkout. Then choose a gift from a compatible online retailer and include your Ghost Code and message-retrieval instructions in the retailer’s gift-message field. When the gift arrives, your recipient can follow the instructions to retrieve your anonymous message.</p>",
+        "price": "$4.99 USD — Ghost Code + Anonymous Message",
+        "price_size": 24,
+        "text_max_width": 704,
+        "text_gap": 16,
+        "primary_label": "Get Your Ghost Code",
+        "primary_link": "shopify://collections/individual-code-via-e-tailers",
+        "secondary_label": "View Merchants",
+        "secondary_link": "shopify://collections/individual-code-via-e-tailers",
+        "secondary_mobile_only": true,
+        "button_min_width": 320,
+        "button_font_size": 25
+      }
+    },
+    "steps": {
+      "type": "product-page-steps",
+      "settings": {
+        "intro": "Five simple steps to add a personal anonymous message to a gift from an online retailer.",
+        "card_style": "icon",
+        "columns": "3",
+        "number_style": "padded",
+        "card_min_height": 269,
+        "illustration": "retail"
+      },
+      "blocks": {
+        "block_1": {
+          "type": "step",
+          "settings": {
+            "title": "PURCHASE YOUR GHOST CODE",
+            "text": "Purchase your Ghost Code through Ghost Giver for $4.99. You’ll receive setup instructions after checkout.",
+            "icon": "bag"
+          }
+        },
+        "block_2": {
+          "type": "step",
+          "settings": {
+            "title": "CREATE YOUR MESSAGE",
+            "text": "Follow the instructions to create a personal anonymous written, audio, or video message.",
+            "icon": "document"
+          }
+        },
+        "block_3": {
+          "type": "step",
+          "settings": {
+            "title": "FIND A GIFT",
+            "text": "Choose a gift from an online retailer that allows you to include a gift message with the delivery.",
+            "icon": "search"
+          }
+        },
+        "block_4": {
+          "type": "step",
+          "settings": {
+            "title": "ADD YOUR GHOST CODE",
+            "text": "Copy your Ghost Code and message-retrieval instructions into the retailer’s gift-message field, then complete your purchase.",
+            "icon": "copy"
+          }
+        },
+        "block_5": {
+          "type": "step",
+          "settings": {
+            "title": "GET NOTIFIED",
+            "text": "You may receive confirmation when the recipient retrieves your anonymous message, unless they opt out. They can also choose to send you a personal thank-you through Ghost Giver.",
+            "icon": "notify"
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4",
+        "block_5"
+      ]
+    },
+    "faq": {
+      "type": "product-page-faq",
+      "settings": {
+        "kicker": "Common Questions",
+        "heading": "Frequently Asked"
+      },
+      "blocks": {
+        "block_1": {
+          "type": "question",
+          "settings": {
+            "question": "Can I remain anonymous when sending a gift through an online retailer?",
+            "answer": "Ghost Giver allows you to include a personal anonymous message without revealing your identity through our service. However, the retailer controls its own packaging, shipping labels, and order information. Be sure to review the retailer's gift options to ensure your name or other identifying information isn't included with the gift."
+          }
+        },
+        "block_2": {
+          "type": "question",
+          "settings": {
+            "question": "What is a Ghost Code, and how does it work?",
+            "answer": "A Ghost Code is a unique code that allows your recipient to retrieve your anonymous message. After purchasing a Ghost Code, you'll receive instructions for creating your message and including the code in the retailer's gift-message field. The recipient visits the website provided, enters the code, and retrieves your message."
+          }
+        },
+        "block_3": {
+          "type": "question",
+          "settings": {
+            "question": "Which online retailers can I use?",
+            "answer": "You can use Ghost Giver with online retailers that allow you to include a personalized gift message with your purchase, such as Amazon and other compatible retailers. Just make sure the retailer supports gift messages and provides enough space for the Ghost Code instructions."
+          }
+        },
+        "block_4": {
+          "type": "question",
+          "settings": {
+            "question": "Can I include a text, audio, or video message?",
+            "answer": "Yes! You can create a personalized text, audio, or video message through Ghost Giver. Your recipient uses the Ghost Code to access your message online, making your gift more personal than a traditional printed gift note."
+          }
+        },
+        "block_5": {
+          "type": "question",
+          "settings": {
+            "question": "Will I receive confirmation or a thank-you from the recipient?",
+            "answer": "You may receive a confirmation text and email when the recipient retrieves your anonymous message, provided they don't uncheck the confirmation notification box. They can also choose to send you a personal thank-you through Ghost Giver without knowing who sent the gift."
+          }
+        },
+        "block_6": {
+          "type": "question",
+          "settings": {
+            "question": "How much does a Ghost Code cost?",
+            "answer": "A Ghost Code costs $4.99. This covers the Ghost Giver anonymous messaging experience. The gift itself, along with any applicable shipping charges, is purchased and paid for separately through your chosen online retailer."
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4",
+        "block_5",
+        "block_6"
+      ]
+    }
+  },
+  "order": [
+    "banner",
+    "intro",
+    "steps",
+    "faq"
+  ]
+}

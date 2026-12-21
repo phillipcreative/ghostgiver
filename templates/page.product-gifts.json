@@ -1,0 +1,147 @@
+{
+  "sections": {
+    "banner": {
+      "type": "product-page-banner",
+      "settings": {
+        "heading": "Ways to ghostgive"
+      }
+    },
+    "intro": {
+      "type": "product-page-intro",
+      "settings": {
+        "art_preset": "gifts",
+        "heading_lead": "Gifts ",
+        "heading_accent": "(Shipped)",
+        "text": "<p>Not sure what to Ghostgive? Choose from our collection of custom Ghost Giver-branded gifts, created in partnership with Velvey. Each gift features a signature pouch and a jar filled with sweet treats, making it easy to surprise someone with something special. We'll ship your gift directly to the recipient without revealing who sent it.</p>",
+        "tighten_text": false,
+        "text_max_width": 694,
+        "note": "After checkout, create a personal anonymous message they can read, hear, or watch. Your gift will arrive with instructions for retrieving your message, adding a little mystery and making your surprise even more memorable."
+      }
+    },
+    "products": {
+      "type": "product-page-products",
+      "settings": {
+        "collection": "gifts-1",
+        "products_to_show": 16
+      }
+    },
+    "steps": {
+      "type": "product-page-steps",
+      "settings": {
+        "intro": "Four simple steps to surprise someone with a shipped gift—anonymously.",
+        "intro_regular": true,
+        "card_style": "image",
+        "illustration": "none",
+        "kicker": "THE PROCESS",
+        "padding_top": 54
+      },
+      "blocks": {
+        "block_1": {
+          "type": "step",
+          "settings": {
+            "title": "CHOOSE A GIFT",
+            "text": "Select the gift you'd like to send, enter the recipient's shipping information, and complete checkout.",
+            "art_preset": "gifts-1"
+          }
+        },
+        "block_2": {
+          "type": "step",
+          "settings": {
+            "title": "CREATE YOUR MESSAGE",
+            "text": "After checkout, follow the instructions to create a personal anonymous written, audio, or video message.",
+            "art_preset": "gifts-2"
+          }
+        },
+        "block_3": {
+          "type": "step",
+          "settings": {
+            "title": "WE SHIP IT",
+            "text": "We'll ship your gift directly to the recipient, along with a Ghost Giver card and envelope containing instructions for retrieving your anonymous message.",
+            "art_preset": "gifts-3"
+          }
+        },
+        "block_4": {
+          "type": "step",
+          "settings": {
+            "title": "GET NOTIFIED",
+            "text": "You may receive a confirmation text or email when the recipient retrieves your anonymous message, unless they opt out. They can also choose to send you a personal thank-you through Ghost Giver.",
+            "art_preset": "gifts-4"
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4"
+      ]
+    },
+    "faq": {
+      "type": "product-page-faq",
+      "settings": {
+        "kicker": "Common Questions",
+        "heading": "Frequently Asked",
+        "padding_top": 28
+      },
+      "blocks": {
+        "block_1": {
+          "type": "question",
+          "settings": {
+            "question": "Will the recipient know who sent the gift?",
+            "answer": "Ghost Giver is designed to keep your identity private from the recipient. We send the gift on your behalf, and you decide whether to include any hints about who you are in your personal message."
+          }
+        },
+        "block_2": {
+          "type": "question",
+          "settings": {
+            "question": "How does the recipient receive their digital gift card?",
+            "answer": "Your gift includes a Ghost Giver message card with instructions for accessing your personal message online. The recipient can use their phone or computer to retrieve and enjoy your message."
+          }
+        },
+        "block_3": {
+          "type": "question",
+          "settings": {
+            "question": "Can I include a personal message with my gift card?",
+            "answer": "Absolutely! After checkout, you'll receive instructions for creating your anonymous written, audio, or video message. Your gift arrives with a Ghost Giver card and envelope that tell the recipient how to retrieve it."
+          }
+        },
+        "block_4": {
+          "type": "question",
+          "settings": {
+            "question": "Can the recipient send me a thank-you?",
+            "answer": "Yes! The recipient can choose to send you a personal thank-you through Ghost Giver without knowing who sent the gift. You can also receive a confirmation text and email when they retrieve your anonymous message, provided they don't uncheck the confirmation notification box."
+          }
+        },
+        "block_5": {
+          "type": "question",
+          "settings": {
+            "question": "What information do I need to send a gift card?",
+            "answer": "You'll need to provide the recipient's name and a valid mailing address at checkout, since Ghost Giver ships the gift directly to them."
+          }
+        },
+        "block_6": {
+          "type": "question",
+          "settings": {
+            "question": "How much does it cost to send a digital gift card?",
+            "answer": "The total cost depends on the gift you choose and the applicable shipping charges. You'll be able to review your total before completing your purchase."
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4",
+        "block_5",
+        "block_6"
+      ]
+    }
+  },
+  "order": [
+    "banner",
+    "intro",
+    "products",
+    "steps",
+    "faq"
+  ]
+}
