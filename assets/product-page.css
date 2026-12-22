@@ -81,11 +81,11 @@
 }
 
 .gg-pp-banner__sky {
-  top: 0;
+  top: 336px;
   left: min(0px, calc(50% - 1063px));
   width: max(1836px, 100%, calc(50% + 1063px));
   height: auto;
-  transform: translateY(-21.85%);
+  transform: translateY(-76.75%);
 }
 
 .gg-pp-banner__house {
