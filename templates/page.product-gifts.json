@@ -30,6 +30,8 @@
       "settings": {
         "intro": "Four simple steps to surprise someone with a shipped gift—anonymously.",
         "intro_regular": true,
+        "intro_width": 600,
+        "list_spacing": 41,
         "card_style": "image",
         "illustration": "none",
         "kicker": "THE PROCESS",

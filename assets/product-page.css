@@ -134,6 +134,7 @@
 
 /* Intro */
 .gg-pp-intro {
+  overflow-x: clip;
   padding: var(--pp-pad-top) 0 var(--pp-pad-bottom);
   background: #fff;
 }
@@ -160,6 +161,10 @@
   width: var(--pp-art-width);
   max-width: none;
   height: auto;
+}
+
+.gg-pp-intro__mobile-art {
+  display: none;
 }
 
 .gg-pp-intro__photo {
@@ -236,7 +241,7 @@
 }
 
 .gg-pp-intro__price {
-  margin-top: 20px;
+  margin-top: var(--pp-intro-price-gap, 20px);
   color: var(--pp-purple) !important;
   font-size: var(--pp-intro-price-size) !important;
   font-weight: 700;
@@ -402,7 +407,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  background: #fff;
+  background: #fff !important;
 }
 
 .gg-pp-step__title {
@@ -623,6 +628,7 @@
 .gg-pp-illustration--retail {
   --pp-illustration-width: 710px;
   --pp-illustration-ratio: 710 / 473;
+  --pp-mobile-illustration-scale: 0.4703;
   --pp-glow-top: 14.68%;
   --pp-glow-left: 24.78%;
   --pp-glow-size: 50.43%;
@@ -929,6 +935,34 @@
     margin-top: calc(35px + var(--pp-intro-frame) * var(--pp-mobile-art-scale) * var(--pp-art-rise));
   }
 
+  /* Email swaps the desktop composite for Figma's mobile layout, where the figure overflows the frame. */
+  .gg-pp-intro__mobile-art {
+    display: block;
+  }
+
+  .gg-pp-intro__mobile-art + .gg-pp-intro__art {
+    display: none;
+  }
+
+  .gg-pp-intro__mobile-bg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 4px solid var(--pp-purple);
+    border-radius: 19px;
+    object-fit: cover;
+  }
+
+  .gg-pp-intro__mobile-figure {
+    position: absolute;
+    bottom: 0;
+    left: -10.89%;
+    width: 153.03%;
+    max-width: none;
+    height: auto;
+    border-radius: 8px;
+  }
+
   .gg-pp-intro__title {
     color: var(--pp-navy) !important;
     font-size: 36px !important;
@@ -1030,7 +1064,7 @@
   .gg-pp-steps--icon .gg-pp-steps__list,
   .gg-pp-steps--columns-3.gg-pp-steps--icon .gg-pp-steps__list {
     align-items: stretch;
-    gap: 52px;
+    gap: 28px;
     max-width: 430px;
     text-align: left;
   }
@@ -1046,11 +1080,11 @@
     grid-template-rows: auto 1fr;
     grid-template-columns: var(--pp-icon-size) 42.88px minmax(0, 1fr);
     align-items: start;
-    min-height: 0;
+    min-height: 118px;
     padding: 0 35.5px 0 33.3px !important;
     border: 0;
     border-radius: 0;
-    background: none;
+    background: none !important;
   }
 
   .gg-pp-steps--icon .gg-pp-step:nth-child(even) {
@@ -1115,7 +1149,7 @@
     position: absolute;
     top: var(--pp-icon-size);
     right: 136.2px;
-    bottom: -56px;
+    bottom: -32px;
     left: 74.2px;
     display: block;
   }
@@ -1328,4 +1362,9 @@
     font-size: 15px;
     letter-spacing: -0.3px;
   }
+}
+
+/* The footer's skyline art lives outside .gg-pp, so it is hidden via the page.product-* template body class. */
+body[class*='page-page.product-'] .bg_img_footer {
+  display: none !important;
 }

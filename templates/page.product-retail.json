@@ -16,6 +16,8 @@
         "text": "<p>Want to surprise someone with a gift from an online retailer—anonymously? With Ghost Giver, you can add a personal anonymous message to gifts purchased from online retailers that allow you to include a gift message with the delivery.</p><p>Simply purchase your Ghost Code and create a personal written, audio, or video message using the instructions provided after checkout. Then choose a gift from a compatible online retailer and include your Ghost Code and message-retrieval instructions in the retailer’s gift-message field. When the gift arrives, your recipient can follow the instructions to retrieve your anonymous message.</p>",
         "price": "$4.99 USD — Ghost Code + Anonymous Message",
         "price_size": 24,
+        "price_gap": 14,
+        "tighten_text": true,
         "text_max_width": 704,
         "text_gap": 16,
         "primary_label": "Get Your Ghost Code",

@@ -90,6 +90,7 @@
     --pp-intro-accent-size: {{ section.settings.accent_size }}px;
     --pp-intro-note-size: {{ section.settings.note_size }}px;
     --pp-intro-price-size: {{ section.settings.price_size }}px;
+    --pp-intro-price-gap: {{ section.settings.price_gap }}px;
     --pp-button-width: {{ section.settings.button_min_width }}px;
     --pp-button-font-size: {{ section.settings.button_font_size }}px;
     --pp-art-rise: {{ art_rise }};
@@ -111,6 +112,26 @@
             widths: '400, 600, 800, 1000'
         }}
       {%- elsif art_width != blank -%}
+        {%- if art_preset == 'email' -%}
+          <span class="gg-pp-intro__mobile-art" aria-hidden="true">
+            <img
+              class="gg-pp-intro__mobile-bg"
+              src="{{ 'product-page-intro-email-mobile-bg.jpg' | asset_url }}"
+              alt=""
+              width="600"
+              height="600"
+              loading="lazy"
+            >
+            <img
+              class="gg-pp-intro__mobile-figure"
+              src="{{ 'product-page-intro-email-mobile-woman.png' | asset_img_url: '820x' }}"
+              alt=""
+              width="820"
+              height="454"
+              loading="lazy"
+            >
+          </span>
+        {%- endif -%}
         <img
           class="gg-pp-intro__art"
           src="{{ 'product-page-intro-' | append: art_preset | append: '.webp' | asset_url }}"
@@ -279,6 +300,16 @@
       "step": 1,
       "unit": "px",
       "default": 19
+    },
+    {
+      "type": "range",
+      "id": "price_gap",
+      "label": "Space above price (desktop)",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 20
     },
     {
       "type": "text",
